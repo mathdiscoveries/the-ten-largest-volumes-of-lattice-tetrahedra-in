@@ -1,0 +1,72 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import LatticeTetrahedraVolumes
+
+/-! # Axiom Verification for `LatticeTetrahedraVolumes` -/
+
+#print axioms LatticeTetrahedraVolumes.abs_binDet_eq_two_cards
+#print axioms LatticeTetrahedraVolumes.abs_binDet_le_two
+#print axioms LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen
+#print axioms LatticeTetrahedraVolumes.binDet_flipX
+#print axioms LatticeTetrahedraVolumes.binDet_flipY
+#print axioms LatticeTetrahedraVolumes.binDet_flipZ
+#print axioms LatticeTetrahedraVolumes.canonTet_mem_topTen_of_deficiency_le_three
+#print axioms LatticeTetrahedraVolumes.coord_eq_sum_ind
+#print axioms LatticeTetrahedraVolumes.exists_perm_to_canon
+#print axioms LatticeTetrahedraVolumes.exists_regular_level_of_gt_cube
+#print axioms LatticeTetrahedraVolumes.homogMatrix_apply
+#print axioms LatticeTetrahedraVolumes.inCube_reflectX
+#print axioms LatticeTetrahedraVolumes.inCube_reflectY
+#print axioms LatticeTetrahedraVolumes.inCube_reflectZ
+#print axioms LatticeTetrahedraVolumes.inCube_swapXY
+#print axioms LatticeTetrahedraVolumes.inCube_swapYZ
+#print axioms LatticeTetrahedraVolumes.ind_not
+#print axioms LatticeTetrahedraVolumes.isAchievableSixVol_four_82
+#print axioms LatticeTetrahedraVolumes.maskCard_comp_perm
+#print axioms LatticeTetrahedraVolumes.maskCard_flipMask
+#print axioms LatticeTetrahedraVolumes.mask_eq_of_le_of_card_two
+#print axioms LatticeTetrahedraVolumes.mem_pairsWithMax
+#print axioms LatticeTetrahedraVolumes.mem_topTenValues_of_isTopTenCoeff
+#print axioms LatticeTetrahedraVolumes.mem_topTen_of_canon_sorted
+#print axioms LatticeTetrahedraVolumes.mem_topTen_of_deficiency_le_three
+#print axioms LatticeTetrahedraVolumes.mem_xTuples
+#print axioms LatticeTetrahedraVolumes.mem_yTuples
+#print axioms LatticeTetrahedraVolumes.mem_zTuples
+#print axioms LatticeTetrahedraVolumes.prod_le_of_sum_ge_four
+#print axioms LatticeTetrahedraVolumes.sharpness_at_four
+#print axioms LatticeTetrahedraVolumes.signedSixVol_canonTet_eq_poly
+#print axioms LatticeTetrahedraVolumes.signedSixVol_eq_det_edgeMatrix
+#print axioms LatticeTetrahedraVolumes.signedSixVol_eq_det_homogMatrix
+#print axioms LatticeTetrahedraVolumes.signedSixVol_eq_levelSum
+#print axioms LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate
+#print axioms LatticeTetrahedraVolumes.signedSixVol_reflectX
+#print axioms LatticeTetrahedraVolumes.signedSixVol_reflectY
+#print axioms LatticeTetrahedraVolumes.signedSixVol_reflectZ
+#print axioms LatticeTetrahedraVolumes.signedSixVol_sum
+#print axioms LatticeTetrahedraVolumes.signedSixVol_swapXY
+#print axioms LatticeTetrahedraVolumes.signedSixVol_swapYZ
+#print axioms LatticeTetrahedraVolumes.sixVol_le_cube_add_prod
+#print axioms LatticeTetrahedraVolumes.sixVol_permute
+#print axioms LatticeTetrahedraVolumes.sixVol_pos_injective
+#print axioms LatticeTetrahedraVolumes.sixVol_reflectX
+#print axioms LatticeTetrahedraVolumes.sixVol_reflectY
+#print axioms LatticeTetrahedraVolumes.sixVol_reflectZ
+#print axioms LatticeTetrahedraVolumes.sixVol_swapXY
+#print axioms LatticeTetrahedraVolumes.sixVol_swapYZ
+#print axioms LatticeTetrahedraVolumes.ten_largest_volumes_classification
+#print axioms LatticeTetrahedraVolumes.topTenList_pairwise_gt
+#print axioms LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card
+#print axioms LatticeTetrahedraVolumes.topTenValues_achievable
+#print axioms LatticeTetrahedraVolumes.twoCount_flip_rev
+#print axioms LatticeTetrahedraVolumes.twoCount_le
+#print axioms LatticeTetrahedraVolumes.xLevel_anti
+#print axioms LatticeTetrahedraVolumes.xLevel_reflectX
+#print axioms LatticeTetrahedraVolumes.yLevel_anti
+#print axioms LatticeTetrahedraVolumes.yLevel_reflectY
+#print axioms LatticeTetrahedraVolumes.zLevel_anti
+#print axioms LatticeTetrahedraVolumes.zLevel_reflectZ

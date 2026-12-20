@@ -1,0 +1,150 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The Ten Largest Volumes of Lattice Tetrahedra in the n-Cube"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For every integer n >= 5, the integers v >= 2n^3 - 3n^2 arising as 6*volume = |det(P1-P0, P2-P0, P3-P0)| of a lattice tetrahedron with vertices in {0,...,n}^3 are exactly the ten strictly decreasing polynomials 2n^3, n^2(2n-1), n(n^2+(n-1)^2), 2n^2(n-1), n^3+(n-1)^3, n(2n^2-3n+2), (n-1)(2n^2-n+1), n(n-1)(2n-1), (n-1)^2(2n+1), and n^2(2n-3). The proof uses a multilinear level-chain decomposition over binary 4-vertex masks, universal chain-deficiency bounds for S >= 4, and a complete 436-case kernel-decided cubic classification for S <= 3, simultaneously proving sharpness at n = 4 where the achievable values >= 80 form an exact 11-element set including 82. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.MG"]
+  msc2020: ["52C07", "52B20", "11H06"]
+
+sources:
+  - title: "The Ten Largest Volumes of Lattice Tetrahedra in the n-Cube"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
+    type: paper
+    location: "https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research finding. All 6 compared theorems (6 of 6 claims C0-C5, zero external Lean barriers) are proved unconditionally in pure-kernel Lean 4.35. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Sequence A103657: Number of different volumes assumed by triangular pyramids in an (n+1)x(n+1)x(n+1) lattice cube"
+    authors:
+      - "Hugo Pfoertner"
+    id: "https://oeis.org/A103657"
+    type: other
+    location: "https://oeis.org/A103657"
+    relationship: background
+    author_endorsement: n/a
+    note: "Open-access OEIS entry (2005) read directly; tabulates total distinct tetrahedron volume counts for n = 1..15."
+  - title: "Sequence A103661: Smallest value of 6*V not occurring among triangular pyramids in an (n+1)x(n+1)x(n+1) lattice cube"
+    authors:
+      - "Hugo Pfoertner"
+    id: "https://oeis.org/A103661"
+    type: other
+    location: "https://oeis.org/A103661"
+    relationship: background
+    author_endorsement: n/a
+    note: "Open-access OEIS entry (2005) read directly; tabulates the smallest missing normalized volume for n = 2..14."
+  - title: "A Survey of the Hadamard Maximal Determinant Problem"
+    authors:
+      - "Patrick Browne"
+      - "Ronan Egan"
+      - "Fintan Hegarty"
+      - "Padraig O Cathain"
+    id: "arxiv:2104.06756"
+    type: paper
+    location: "https://arxiv.org/abs/2104.06756"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electronic Journal of Combinatorics 28 (2021), no. 4, #P4.41, doi:10.37236/10367; open-access arXiv:2104.06756v4 PDF read directly."
+  - title: "Determinants of binary matrices achieve every integral value up to Omega(2^n/n)"
+    authors:
+      - "Rikhav Shah"
+    id: "arxiv:2006.04701"
+    type: paper
+    location: "https://arxiv.org/abs/2006.04701"
+    relationship: background
+    author_endorsement: n/a
+    note: "Linear Algebra and its Applications (2022), doi:10.1016/j.laa.2022.03.024; open-access arXiv:2006.04701v2 PDF read directly."
+  - title: "On the number of tetrahedra with minimum, unit, and distinct volumes in three-space"
+    authors:
+      - "Adrian Dumitrescu"
+      - "Csaba D. Toth"
+    id: "arxiv:0710.3810"
+    type: paper
+    location: "https://arxiv.org/abs/0710.3810"
+    relationship: background
+    author_endorsement: n/a
+    note: "Combinatorics, Probability and Computing 17 (2008), 203-224, doi:10.1017/S096354830700884X; open-access arXiv:0710.3810v1 PDF read directly."
+  - title: "Counting all regular tetrahedra in {0, 1, ..., n}^3"
+    authors:
+      - "Eugen J. Ionascu"
+    id: "arxiv:0912.1062"
+    type: paper
+    location: "https://arxiv.org/abs/0912.1062"
+    relationship: background
+    author_endorsement: n/a
+    note: "Open-access arXiv:0912.1062v1 (2009) PDF read directly; studies counts of regular lattice tetrahedra in {0,...,n}^3."
+  - title: "Lattice 3-polytopes with few lattice points"
+    authors:
+      - "Monica Blanco"
+      - "Francisco Santos"
+    id: "arxiv:1409.6701"
+    type: paper
+    location: "https://arxiv.org/abs/1409.6701"
+    relationship: background
+    author_endorsement: n/a
+    note: "SIAM Journal on Discrete Mathematics (2016), doi:10.1137/15M1014450; open-access arXiv:1409.6701v3 PDF read directly."
+  - title: "Enumeration of lattice polytopes by their volume"
+    authors:
+      - "Gabriele Balletti"
+    id: "arxiv:1811.03357"
+    type: paper
+    location: "https://arxiv.org/abs/1811.03357"
+    relationship: background
+    author_endorsement: n/a
+    note: "Discrete & Computational Geometry (2020), doi:10.1007/s00454-020-00187-y; open-access arXiv:1811.03357v1 PDF read directly."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems in comparator.json unconditionally (zero external Lean barriers; LatticeTetrahedraVolumes/Verify.lean checks axioms on 61 explicitly listed theorems and lemmas in LatticeTetrahedraVolumes, including all 6 compared theorems; LatticeTetrahedraVolumes/Sanity.lean provides 6 hypothesis-satisfiability witnesses covering all 6 compared theorems plus standalone positive and negative tests covering all specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with Lean 4.35.0 kernel checking (lake build and LatticeTetrahedraVolumes/Verify.lean axiom checks on Solution.lean and the proved library, while Challenge.lean holds Palomar Comparator sorry placeholders; mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission); raw prompt and session transcripts are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author handled problem selection, workflow operation, and release curation without manually authoring or refereeing the proofs; AI systems handled Lean 4 formalization and automated statement-fidelity checking documented in LatticeTetrahedraVolumes/fidelity.json, while the Lean 4.35.0 kernel (via lake build and LatticeTetrahedraVolumes/Verify.lean) performed mechanical proof checking (with Palomar Comparator verification running after submission). Raw prompt and session transcripts are unrecorded in this archive. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 6 of 6 compared theorems (C0-C5) are proved unconditionally in pure-kernel Lean 4.35 with zero external Lean barriers."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "An automated statement-fidelity assessment examines all 6 compared formal theorem statements, all project-local specification definitions in Challenge.lean, and the Sanity.lean tests (6 hypothesis-satisfiability witnesses plus standalone affirmative and negative definition tests), mapping and comparing the formal statements against the companion informal mathematical statements in LatticeTetrahedraVolumes/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and LatticeTetrahedraVolumes/Verify.lean covering 61 explicitly listed theorems and lemmas, including all 6 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "LatticeTetrahedraVolumes"
+  theorems:
+    - name: "signedSixVol_identities_and_nondegenerate"
+      informal: "Claim C0: signedSixVol equals both the 3x3 edge-vector Matrix.det and the 4x4 homogeneous Matrix.det, sixVol is S4-invariant under vertex permutations, and positive sixVol forces pairwise distinct vertices."
+    - name: "topTenList_strictly_decreasing_and_card"
+      informal: "Claim C1: for every n >= 4, the ten polynomials in topTenList n are strictly decreasing, have cardinality 10, and satisfy v >= 2n^3 - 3n^2."
+    - name: "topTenValues_achievable"
+      informal: "Claim C2: for every n >= 2, all ten values in topTenValues n are achievable as sixVol of explicit lattice tetrahedra in {0,...,n}^3."
+    - name: "achievable_ge_threshold_mem_topTen"
+      informal: "Claim C3: for every n >= 5, every achievable normalized volume v >= 2n^3 - 3n^2 belongs to topTenValues n."
+    - name: "ten_largest_volumes_classification"
+      informal: "Claim C4: for every n >= 5, the set of achievable normalized volumes v >= 2n^3 - 3n^2 equals topTenValues n, has cardinality 10, and is strictly decreasing in the stated order."
+    - name: "sharpness_at_four"
+      informal: "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and explicitly achieved."

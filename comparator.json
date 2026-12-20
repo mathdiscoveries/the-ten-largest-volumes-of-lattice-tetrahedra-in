@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate",
+    "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card",
+    "LatticeTetrahedraVolumes.topTenValues_achievable",
+    "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen",
+    "LatticeTetrahedraVolumes.ten_largest_volumes_classification",
+    "LatticeTetrahedraVolumes.sharpness_at_four"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

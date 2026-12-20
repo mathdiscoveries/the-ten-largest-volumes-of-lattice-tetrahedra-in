@@ -1,0 +1,64 @@
+# The Ten Largest Volumes of Lattice Tetrahedra in the `n`-Cube (Lean 4 Formalization)
+
+Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization proving all **6 of 6** compared theorems in `comparator.json` unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally contains the 6 Palomar Comparator `sorry` placeholders).
+
+- **Result page:** <https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in>
+- **Credit:** Generated and checked by AI systems.
+- **Referee status:** No human mathematician has yet refereed the proof.
+
+## Mathematical Summary
+
+For any four lattice points $P_0, P_1, P_2, P_3 \in \{0, \dots, n\}^3$, let
+$$
+\operatorname{sixVol}(P_0, P_1, P_2, P_3)
+  = \bigl|\det(P_1 - P_0,\; P_2 - P_0,\; P_3 - P_0)\bigr| \in \mathbb{Z}_{\ge 0}
+$$
+denote $6$ times the Euclidean volume of the simplex $\operatorname{conv}\{P_0, P_1, P_2, P_3\}$.
+
+1. **Classification for all $n \ge 5$ (`ten_largest_volumes_classification`, `C4`):** The integers $v \ge 2n^3 - 3n^2$ arising as $\operatorname{sixVol}(P_0, P_1, P_2, P_3)$ with vertices in $\{0, \dots, n\}^3$ are **exact ten distinct values**, strictly decreasing in the order:
+   $$
+   2n^3,\; n^2(2n - 1),\; n(n^2 + (n - 1)^2),\; 2n^2(n - 1),\; n^3 + (n - 1)^3,
+   $$
+   $$
+   n(2n^2 - 3n + 2),\; (n - 1)(2n^2 - n + 1),\; n(n - 1)(2n - 1),\; (n - 1)^2(2n + 1),\; n^2(2n - 3).
+   $$
+2. **Sharpness at $n = 4$ (`sharpness_at_four`, `C5`):** For $n = 4$ ($2n^3 - 3n^2 = 80$), the achievable values $v \ge 80$ form an exact **11-element** set consisting of the ten polynomial values $\{128, 112, 100, 96, 91, 88, 87, 84, 81, 80\}$ together with the extra value $82$ (realized by $(0,0,1), (4,0,4), (4,3,0), (2,4,4)$).
+
+## Compared Theorems (`comparator.json`)
+
+| Claim | Theorem | Scope |
+|---|---|---|
+| `C0` | `LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate` | $3 \times 3$ and $4 \times 4$ `Matrix.det` identities, $S_4$ vertex-permutation invariance, and injectivity of vertices whenever `sixVol > 0`. |
+| `C1` | `LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card` | For all $n \ge 4$, strict decreasing order, cardinality $10$, and $v \ge 2n^3 - 3n^2$ for all $v \in \mathrm{topTenValues}(n)$. |
+| `C2` | `LatticeTetrahedraVolumes.topTenValues_achievable` | For all $n \ge 2$, explicit parametric lattice tetrahedra in $\{0, \dots, n\}^3$ realizing all ten values. |
+| `C3` | `LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen` | For all $n \ge 5$, every achievable $v \ge 2n^3 - 3n^2$ lies in $\mathrm{topTenValues}(n)$. |
+| `C4` | `LatticeTetrahedraVolumes.ten_largest_volumes_classification` | Full equivalence, cardinality $10$, and strict ordering for all $n \ge 5$. |
+| `C5` | `LatticeTetrahedraVolumes.sharpness_at_four` | Complete 11-element classification at $n = 4$ (`insert 82 (topTenValues 4)`). |
+
+## Verification Scope
+
+- **Kernel checking:** `lake build` compiles `LatticeTetrahedraVolumes`, `Challenge`, and `Solution` cleanly under Lean `v4.35.0` + Mathlib `v4.35.0`.
+- **Replaying verification and sanity checks:** From this Lean directory, run:
+  ```bash
+  lake build LatticeTetrahedraVolumes.Verify
+  lake build LatticeTetrahedraVolumes.Sanity
+  ```
+- **Axiom checking:** `LatticeTetrahedraVolumes/Verify.lean` runs `#print axioms` on **61 explicitly listed theorems and lemmas** in `LatticeTetrahedraVolumes` (including all 6 compared theorems `C0`–`C5`), confirming only standard axioms `{propext, Classical.choice, Quot.sound}` and zero `sorryAx` / `Lean.ofReduceBool`.
+- **Specification sanity checks:** `LatticeTetrahedraVolumes/Sanity.lean` imports only `Challenge` and provides 6 nonvacuity checks (`C0`–`C5`) plus 19 standalone affirmative and negative calibration tests (25 standalone theorems in total) covering every project-local definition in `Challenge.lean`.
+- **Statement-fidelity audit:** Documented in `LatticeTetrahedraVolumes/fidelity.json`.
+- **Note on Palomar Comparator:** Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
+
+## Prior Work and References
+
+Background literature documenting empirical lattice-tetrahedron volume spectra, maximal determinant spectra, and low-volume lattice $3$-polytopes:
+
+- H. Pfoertner (2005), *Number of different volumes of tetrahedra with vertices in an $(n+1) \times (n+1) \times (n+1)$ grid*, OEIS A103657 (<https://oeis.org/A103657>).
+- H. Pfoertner (2005), *Smallest multiple of $1/6$ not occurring as the volume of a tetrahedron with vertices in an $(n+1) \times (n+1) \times (n+1)$ grid*, OEIS A103661 (<https://oeis.org/A103661>).
+- P. Browne, R. Egan, F. Hegarty, and P. Ó Catháin (2021), *A survey of the Hadamard maximal determinant problem*, Electronic Journal of Combinatorics 28(4), #P4.41 (`doi:10.37236/10367`, `arXiv:2104.06756`).
+- R. Shah (2022), *Determinants of binary matrices achieve every integral value up to $\Omega(2^n/n)$*, Linear Algebra and its Applications (`doi:10.1016/j.laa.2022.03.024`, `arXiv:2006.04701`).
+- A. Dumitrescu and C. D. Tóth (2008), *On the number of tetrahedra with minimum, unit, and distinct volumes in three-space*, Combinatorics, Probability and Computing 17, 203–224 (`doi:10.1017/S096354830700884X`, `arXiv:0710.3810`).
+- E. J. Ionascu (2009), *Counting all regular tetrahedra in $\{0, 1, \dots, n\}^3$*, `arXiv:0912.1062` (OEIS A103158).
+- M. Blanco and F. Santos (2016), *Lattice $3$-polytopes with few lattice points*, SIAM Journal on Discrete Mathematics (`doi:10.1137/15M1014450`, `arXiv:1409.6701`).
+- G. Balletti (2020), *Enumeration of lattice polytopes by their volume*, Discrete & Computational Geometry (`doi:10.1007/s00454-020-00187-y`, `arXiv:1811.03357`).
+
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.

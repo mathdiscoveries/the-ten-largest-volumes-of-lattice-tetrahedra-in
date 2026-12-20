@@ -1,0 +1,1179 @@
+{
+  "status": "PASS",
+  "verify_file": "LatticeTetrahedraVolumes/Verify.lean",
+  "print_axioms_statements": 61,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "nat_truncating_sub",
+      "declaration": "LatticeTetrahedraVolumes.edgeMatrix",
+      "snippet": "![![p₁.1 - p₀.1, p₁.2.1 - p₀.2.1, p₁.2.2 - p₀.2.2],",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 63,
+      "kind": "nat_truncating_sub",
+      "declaration": "LatticeTetrahedraVolumes.topTenList",
+      "snippet": "m ^ 2 * (2 * m - 1),",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 57,
+      "kind": "nat_truncating_sub",
+      "declaration": "LatticeTetrahedraVolumes.volumeThreshold",
+      "snippet": "2 * (n : ℤ) ^ 3 - 3 * (n : ℤ) ^ 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "LatticeTetrahedraVolumes",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "LatticeTetrahedraVolumes/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "a7ca5ee86646317a3d372c62000537f2cd93fb810d0dfef768389533ee27f0a8",
+  "per_file_sha256": {
+    "LatticeTetrahedraVolumes.lean": "bc6ba7e1324e0d7371c576412b9d573351ce27608a548fd92d1623828e55efac",
+    "LatticeTetrahedraVolumes/Basic.lean": "9ab6487af26403497f2415560c7373420f7c362e0461fd90d7f457bd88a64d63",
+    "LatticeTetrahedraVolumes/Defs.lean": "e7437fe71b25fda3769290b3a1bee2d7987550d0d9a24bf24ed80c2fd6066bf2",
+    "LatticeTetrahedraVolumes/LevelChain.lean": "07ce61e9fb5580ce610012e7b66f34b797a704f75c8d0962216391c392b12b19",
+    "LatticeTetrahedraVolumes/Sanity.lean": "828e113d7b3b8c48b24a0bbdf8a362f4887fa365100a722c795384c57e862fc4",
+    "LatticeTetrahedraVolumes/Verify.lean": "3c8c728bc1bdca9cd2eb99a7b5f1edf1d5320e565815774c2bf570fcae850949",
+    "LatticeTetrahedraVolumes/Witnesses.lean": "3dda9954cc2bee47d251a0cb1b9c7efa4e2d97876ac8cccc01bcd4ac9f70281a"
+  },
+  "inputs_sha256": {
+    "LatticeTetrahedraVolumes/Verify.lean": "3c8c728bc1bdca9cd2eb99a7b5f1edf1d5320e565815774c2bf570fcae850949",
+    "LatticeTetrahedraVolumes.lean": "bc6ba7e1324e0d7371c576412b9d573351ce27608a548fd92d1623828e55efac",
+    "LatticeTetrahedraVolumes/Basic.lean": "9ab6487af26403497f2415560c7373420f7c362e0461fd90d7f457bd88a64d63",
+    "LatticeTetrahedraVolumes/Defs.lean": "e7437fe71b25fda3769290b3a1bee2d7987550d0d9a24bf24ed80c2fd6066bf2",
+    "LatticeTetrahedraVolumes/LevelChain.lean": "07ce61e9fb5580ce610012e7b66f34b797a704f75c8d0962216391c392b12b19",
+    "LatticeTetrahedraVolumes/Witnesses.lean": "3dda9954cc2bee47d251a0cb1b9c7efa4e2d97876ac8cccc01bcd4ac9f70281a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ce6f414a6bb9a7ee189392bc10126de56f5067876e1132735d90fc93ac49b528"
+  },
+  "per_file_code_signatures": {
+    "LatticeTetrahedraVolumes.lean": {
+      "code_sha256": "050bf3a7dc4f469ff1b5cce90293350fe1979d187ea8d083f32862cc128221d5",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/Basic.lean": {
+      "code_sha256": "a8097d83737445a10ee28b37dd31076a56340c9c39f53c2281a71bd934749067",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/Defs.lean": {
+      "code_sha256": "1a5cc0aee6afef3cfe8efea17a36e253b1da155cb0825ab9c0e88252b6cb04d1",
+      "code_lines": 46,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/LevelChain.lean": {
+      "code_sha256": "04729d4589c908e9d4ee5b2b9b05529c78d50cbe4ee9ed091c61d337a157bf34",
+      "code_lines": 1254,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "mod_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ],
+        [
+          386,
+          false,
+          "decl_doc"
+        ],
+        [
+          439,
+          false,
+          "decl_doc"
+        ],
+        [
+          508,
+          false,
+          "mod_doc"
+        ],
+        [
+          508,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          520,
+          false,
+          "decl_doc"
+        ],
+        [
+          524,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ],
+        [
+          550,
+          false,
+          "decl_doc"
+        ],
+        [
+          571,
+          false,
+          "decl_doc"
+        ],
+        [
+          578,
+          false,
+          "decl_doc"
+        ],
+        [
+          589,
+          false,
+          "decl_doc"
+        ],
+        [
+          600,
+          false,
+          "decl_doc"
+        ],
+        [
+          701,
+          false,
+          "mod_doc"
+        ],
+        [
+          827,
+          false,
+          "decl_doc"
+        ],
+        [
+          900,
+          false,
+          "decl_doc"
+        ],
+        [
+          930,
+          false,
+          "decl_doc"
+        ],
+        [
+          960,
+          false,
+          "decl_doc"
+        ],
+        [
+          1002,
+          false,
+          "decl_doc"
+        ],
+        [
+          1123,
+          false,
+          "decl_doc"
+        ],
+        [
+          1156,
+          false,
+          "decl_doc"
+        ],
+        [
+          1187,
+          false,
+          "decl_doc"
+        ],
+        [
+          1194,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/Sanity.lean": {
+      "code_sha256": "f826f7799f53aaa191e57db738e2dcc1fe2205450cfe90876f6fccab2495a66c",
+      "code_lines": 100,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/Verify.lean": {
+      "code_sha256": "6ebe3dc31b7fce109aecb9b8673d5a21cda9da91f3ba599137ec01022af3ed54",
+      "code_lines": 63,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "LatticeTetrahedraVolumes/Witnesses.lean": {
+      "code_sha256": "73ce0faee5353b4b6c2dd372bbedf94e410c744e8969af94fb61c347b2937219",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "ce6f414a6bb9a7ee189392bc10126de56f5067876e1132735d90fc93ac49b528",
+    "lakefile.toml": "0d955c709a497a5bcb66f00032100a203f9ee2707db8f10776b1e7eb80f5365a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_neg",
+      "LatticeTetrahedraVolumes.Sanity.achievable_ge_threshold_mem_topTen_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_neg",
+      "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_neg",
+      "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_neg_orientation",
+      "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_pos",
+      "LatticeTetrahedraVolumes.Sanity.signedSixVol_identities_and_nondegenerate_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sharpness_at_four_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_neg",
+      "LatticeTetrahedraVolumes.Sanity.topTenList_strictly_decreasing_and_card_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_high",
+      "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_low",
+      "LatticeTetrahedraVolumes.Sanity.topTenValues_achievable_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sanity_inCube_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_neg",
+      "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_pos",
+      "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_neg",
+      "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_neg",
+      "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_pos",
+      "LatticeTetrahedraVolumes.Sanity.ten_largest_volumes_classification_nonvacuous",
+      "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_pos"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 11,
+    "negative_tests": 10,
+    "errors": []
+  },
+  "declarations_verified": 61,
+  "axioms_stdout_sha256": "4e62f21a33365a1c0988fb1178dec0b310e4e0cf3e6707e997efd6ab38f6ba82",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "LatticeTetrahedraVolumes.inCube_swapXY": "∀ {n : Nat} {p : LatticeTetrahedraVolumes.LatticePoint},   LatticeTetrahedraVolumes.InCube n p → LatticeTetrahedraVolumes.InCube n (LatticeTetrahedraVolumes.swapXY p)",
+      "LatticeTetrahedraVolumes.inCube_swapYZ": "∀ {n : Nat} {p : LatticeTetrahedraVolumes.LatticePoint},   LatticeTetrahedraVolumes.InCube n p → LatticeTetrahedraVolumes.InCube n (LatticeTetrahedraVolumes.swapYZ p)",
+      "LatticeTetrahedraVolumes.ind_not": "∀ (b : Bool), Eq (LatticeTetrahedraVolumes.ind b.not) (instHSub.hSub 1 (LatticeTetrahedraVolumes.ind b))",
+      "LatticeTetrahedraVolumes.abs_binDet_eq_two_cards": "∀ {X Y Z : LatticeTetrahedraVolumes.Mask},   Eq (abs (LatticeTetrahedraVolumes.binDet X Y Z)) 2 →     And (Eq (LatticeTetrahedraVolumes.maskCard X) 2)       (And (Eq (LatticeTetrahedraVolumes.maskCard Y) 2) (Eq (LatticeTetrahedraVolumes.maskCard Z) 2))",
+      "LatticeTetrahedraVolumes.abs_binDet_le_two": "∀ (X Y Z : LatticeTetrahedraVolumes.Mask), Int.instLEInt.le (abs (LatticeTetrahedraVolumes.binDet X Y Z)) 2",
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": "∀ (n : Nat),   instLENat.le 5 n →     ∀ (v : Int),       LatticeTetrahedraVolumes.IsAchievableSixVol n v →         Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n) v →           SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n) v",
+      "LatticeTetrahedraVolumes.binDet_flipX": "∀ (X Y Z : LatticeTetrahedraVolumes.Mask),   Eq (LatticeTetrahedraVolumes.binDet (LatticeTetrahedraVolumes.flipMask X) Y Z)     (Int.instNegInt.neg (LatticeTetrahedraVolumes.binDet X Y Z))",
+      "LatticeTetrahedraVolumes.binDet_flipY": "∀ (X Y Z : LatticeTetrahedraVolumes.Mask),   Eq (LatticeTetrahedraVolumes.binDet X (LatticeTetrahedraVolumes.flipMask Y) Z)     (Int.instNegInt.neg (LatticeTetrahedraVolumes.binDet X Y Z))",
+      "LatticeTetrahedraVolumes.binDet_flipZ": "∀ (X Y Z : LatticeTetrahedraVolumes.Mask),   Eq (LatticeTetrahedraVolumes.binDet X Y (LatticeTetrahedraVolumes.flipMask Z))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.binDet X Y Z))",
+      "LatticeTetrahedraVolumes.canonTet_mem_topTen_of_deficiency_le_three": "∀ {n : Nat},   instLENat.le 4 n →     ∀ {dx dy dz : Prod Nat (Prod Nat (Prod Nat Nat))} {a b c : Nat},       Eq (instHAdd.hAdd (Nat.instMax.max dx.fst dx.snd.snd.snd) (Nat.instMax.max dx.snd.fst dx.snd.snd.fst)) a →         Eq (instHAdd.hAdd (Nat.instMax.max dy.fst dy.snd.fst) (Nat.instMax.max dy.snd.snd.fst dy.snd.snd.snd)) b →           Eq (instHAdd.hAdd (Nat.instMax.max dz.fst dz.snd.snd.fst) (Nat.instMax.max dz.snd.fst dz.snd.snd.snd)) c →             instLENat.le b a →               instLENat.le c b →                 instLENat.le (instHAdd.hAdd (instHAdd.hAdd a b) c) 3 →                   Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n)                       (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.canonTet n dx dy dz 0)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 1)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 2)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 3)) →                     SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n)                       (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.canonTet n dx dy dz 0)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 1)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 2)                         (LatticeTetrahedraVolumes.canonTet n dx dy dz 3))",
+      "LatticeTetrahedraVolumes.coord_eq_sum_ind": "∀ (n : Nat) (x : Int),   Int.instLEInt.le 0 x →     Int.instLEInt.le x n.cast →       Eq x         (Finset.univ.sum fun t =>           LatticeTetrahedraVolumes.ind             (((instHAdd.hAdd t.val.cast 1).decLe x).decide (Int.instLEInt.le (instHAdd.hAdd t.val.cast 1) x)))",
+      "LatticeTetrahedraVolumes.exists_perm_to_canon": "∀ {X Y Z : LatticeTetrahedraVolumes.Mask},   Eq (X 0) Bool.false →     Eq (Y 0) Bool.false →       Eq (Z 0) Bool.false →         Eq (abs (LatticeTetrahedraVolumes.binDet X Y Z)) 2 →           Exists fun σ =>             And (Eq (fun i => X (EquivLike.toFunLike.coe σ i)) LatticeTetrahedraVolumes.canonX)               (And (Eq (fun i => Y (EquivLike.toFunLike.coe σ i)) LatticeTetrahedraVolumes.canonY)                 (Eq (fun i => Z (EquivLike.toFunLike.coe σ i)) LatticeTetrahedraVolumes.canonZ))",
+      "LatticeTetrahedraVolumes.exists_regular_level_of_gt_cube": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     Int.instLTInt.lt (instHPow.hPow n.cast 3) (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) →       Exists fun t₀ =>         Exists fun s₀ =>           Exists fun r₀ =>             Eq               (abs                 (LatticeTetrahedraVolumes.binDet (LatticeTetrahedraVolumes.xLevel n P t₀)                   (LatticeTetrahedraVolumes.yLevel n P s₀) (LatticeTetrahedraVolumes.zLevel n P r₀)))               2",
+      "LatticeTetrahedraVolumes.homogMatrix_apply": "∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) (i j : Fin 4),   Eq (LatticeTetrahedraVolumes.homogMatrix (P 0) (P 1) (P 2) (P 3) i j)     (LatticeTetrahedraVolumes.homogMatrix_apply.match_1 (fun j => Int) j (fun _ => 1) (fun _ => (P i).fst)       (fun _ => (P i).snd.fst) fun _ => (P i).snd.snd)",
+      "LatticeTetrahedraVolumes.inCube_reflectX": "∀ {n : Nat} {p : LatticeTetrahedraVolumes.LatticePoint},   LatticeTetrahedraVolumes.InCube n p → LatticeTetrahedraVolumes.InCube n (LatticeTetrahedraVolumes.reflectX n p)",
+      "LatticeTetrahedraVolumes.inCube_reflectY": "∀ {n : Nat} {p : LatticeTetrahedraVolumes.LatticePoint},   LatticeTetrahedraVolumes.InCube n p → LatticeTetrahedraVolumes.InCube n (LatticeTetrahedraVolumes.reflectY n p)",
+      "LatticeTetrahedraVolumes.inCube_reflectZ": "∀ {n : Nat} {p : LatticeTetrahedraVolumes.LatticePoint},   LatticeTetrahedraVolumes.InCube n p → LatticeTetrahedraVolumes.InCube n (LatticeTetrahedraVolumes.reflectZ n p)",
+      "LatticeTetrahedraVolumes.isAchievableSixVol_four_82": "LatticeTetrahedraVolumes.IsAchievableSixVol 4 82",
+      "LatticeTetrahedraVolumes.maskCard_comp_perm": "∀ (m : LatticeTetrahedraVolumes.Mask) (σ : Equiv.Perm (Fin 4)),   Eq (LatticeTetrahedraVolumes.maskCard fun i => m (EquivLike.toFunLike.coe σ i)) (LatticeTetrahedraVolumes.maskCard m)",
+      "LatticeTetrahedraVolumes.maskCard_flipMask": "∀ (m : LatticeTetrahedraVolumes.Mask),   Eq (LatticeTetrahedraVolumes.maskCard (LatticeTetrahedraVolumes.flipMask m))     (instHSub.hSub 4 (LatticeTetrahedraVolumes.maskCard m))",
+      "LatticeTetrahedraVolumes.mask_eq_of_le_of_card_two": "∀ {m₁ m₂ : LatticeTetrahedraVolumes.Mask},   (∀ (i : Fin 4), Eq (m₁ i) Bool.true → Eq (m₂ i) Bool.true) →     Eq (LatticeTetrahedraVolumes.maskCard m₁) 2 → Eq (LatticeTetrahedraVolumes.maskCard m₂) 2 → Eq m₁ m₂",
+      "LatticeTetrahedraVolumes.mem_pairsWithMax": "∀ {k u v : Nat},   Eq (Nat.instMax.max u v) k → List.instMembership.mem (LatticeTetrahedraVolumes.pairsWithMax k) { fst := u, snd := v }",
+      "LatticeTetrahedraVolumes.mem_topTenValues_of_isTopTenCoeff": "∀ (n : Nat) {S1 Q C : Int},   Eq (LatticeTetrahedraVolumes.isTopTenCoeff S1 Q C) Bool.true →     SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n)       (instHAdd.hAdd         (instHAdd.hAdd           (instHSub.hSub (instHMul.hMul 2 (instHPow.hPow n.cast 3)) (instHMul.hMul S1 (instHPow.hPow n.cast 2)))           (instHMul.hMul Q n.cast))         C)",
+      "LatticeTetrahedraVolumes.mem_topTen_of_canon_sorted": "∀ {n : Nat},   instLENat.le 4 n →     ∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),       (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →         ∀ {t₀ s₀ r₀ : Fin n},           Eq (LatticeTetrahedraVolumes.xLevel n P t₀) LatticeTetrahedraVolumes.canonX →             Eq (LatticeTetrahedraVolumes.yLevel n P s₀) LatticeTetrahedraVolumes.canonY →               Eq (LatticeTetrahedraVolumes.zLevel n P r₀) LatticeTetrahedraVolumes.canonZ →                 instLENat.le (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.yLevel n P)))                     (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.xLevel n P))) →                   instLENat.le                       (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.zLevel n P)))                       (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.yLevel n P))) →                     instLENat.le                         (instHAdd.hAdd                           (instHAdd.hAdd                             (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.xLevel n P)))                             (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.yLevel n P))))                           (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.zLevel n P))))                         3 →                       Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n)                           (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) →                         SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n)                           (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3))",
+      "LatticeTetrahedraVolumes.mem_topTen_of_deficiency_le_three": "∀ {n : Nat},   instLENat.le 4 n →     ∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),       (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →         ∀ {t₀ s₀ r₀ : Fin n},           Eq               (abs                 (LatticeTetrahedraVolumes.binDet (LatticeTetrahedraVolumes.xLevel n P t₀)                   (LatticeTetrahedraVolumes.yLevel n P s₀) (LatticeTetrahedraVolumes.zLevel n P r₀)))               2 →             instLENat.le                 (instHAdd.hAdd                   (instHAdd.hAdd                     (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.xLevel n P)))                     (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.yLevel n P))))                   (instHSub.hSub n (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.zLevel n P))))                 3 →               Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n)                   (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) →                 SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n)                   (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3))",
+      "LatticeTetrahedraVolumes.mem_xTuples": "∀ {a u0 u1 u2 u3 : Nat},   Eq (instHAdd.hAdd (Nat.instMax.max u0 u3) (Nat.instMax.max u1 u2)) a →     List.instMembership.mem (LatticeTetrahedraVolumes.xTuples a)       { fst := u0, snd := { fst := u1, snd := { fst := u2, snd := u3 } } }",
+      "LatticeTetrahedraVolumes.mem_yTuples": "∀ {b u0 u1 u2 u3 : Nat},   Eq (instHAdd.hAdd (Nat.instMax.max u0 u1) (Nat.instMax.max u2 u3)) b →     List.instMembership.mem (LatticeTetrahedraVolumes.yTuples b)       { fst := u0, snd := { fst := u1, snd := { fst := u2, snd := u3 } } }",
+      "LatticeTetrahedraVolumes.mem_zTuples": "∀ {c u0 u1 u2 u3 : Nat},   Eq (instHAdd.hAdd (Nat.instMax.max u0 u2) (Nat.instMax.max u1 u3)) c →     List.instMembership.mem (LatticeTetrahedraVolumes.zTuples c)       { fst := u0, snd := { fst := u1, snd := { fst := u2, snd := u3 } } }",
+      "LatticeTetrahedraVolumes.prod_le_of_sum_ge_four": "∀ {n a b c : Nat},   instLENat.le 4 n →     instLENat.le a n →       instLENat.le b n →         instLENat.le c n →           instLENat.le 4 (instHAdd.hAdd (instHAdd.hAdd a b) c) →             Int.instLEInt.le               (instHMul.hMul (instHMul.hMul (instHSub.hSub n a).cast (instHSub.hSub n b).cast) (instHSub.hSub n c).cast)               (instHMul.hMul (instHPow.hPow (instHSub.hSub n.cast 1) 2) (instHSub.hSub n.cast 2))",
+      "LatticeTetrahedraVolumes.sharpness_at_four": "And   (∀ (v : Int),     Iff       (And (LatticeTetrahedraVolumes.IsAchievableSixVol 4 v)         (Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold 4) v))       (SetLike.instMembership.mem (Finset.instInsert.insert 82 (LatticeTetrahedraVolumes.topTenValues 4)) v))   (And (Not (SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues 4) 82))     (And (Eq (Finset.instInsert.insert 82 (LatticeTetrahedraVolumes.topTenValues 4)).card 11)       (And (Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold 4) 82)         (LatticeTetrahedraVolumes.IsAchievableSixVol 4 82))))",
+      "LatticeTetrahedraVolumes.signedSixVol_canonTet_eq_poly": "∀ (n : Nat) (dx dy dz : Prod Nat (Prod Nat (Prod Nat Nat))),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.canonTet n dx dy dz 0)       (LatticeTetrahedraVolumes.canonTet n dx dy dz 1) (LatticeTetrahedraVolumes.canonTet n dx dy dz 2)       (LatticeTetrahedraVolumes.canonTet n dx dy dz 3))     (instHAdd.hAdd       (instHAdd.hAdd         (instHSub.hSub (instHMul.hMul 2 (instHPow.hPow n.cast 3))           (instHMul.hMul (LatticeTetrahedraVolumes.polyS1 dx dy dz) (instHPow.hPow n.cast 2)))         (instHMul.hMul (LatticeTetrahedraVolumes.polyQ dx dy dz) n.cast))       (LatticeTetrahedraVolumes.polyC dx dy dz))",
+      "LatticeTetrahedraVolumes.signedSixVol_eq_det_edgeMatrix": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃) (LatticeTetrahedraVolumes.edgeMatrix p₀ p₁ p₂ p₃).det",
+      "LatticeTetrahedraVolumes.signedSixVol_eq_det_homogMatrix": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃) (LatticeTetrahedraVolumes.homogMatrix p₀ p₁ p₂ p₃).det",
+      "LatticeTetrahedraVolumes.signedSixVol_eq_levelSum": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     Eq (LatticeTetrahedraVolumes.signedSixVol (P 0) (P 1) (P 2) (P 3))       (Finset.univ.sum fun t =>         Finset.univ.sum fun s =>           Finset.univ.sum fun r =>             LatticeTetrahedraVolumes.binDet (LatticeTetrahedraVolumes.xLevel n P t)               (LatticeTetrahedraVolumes.yLevel n P s) (LatticeTetrahedraVolumes.zLevel n P r))",
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": "And   (∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),     Eq (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃) (LatticeTetrahedraVolumes.edgeMatrix p₀ p₁ p₂ p₃).det)   (And     (∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),       Eq (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃) (LatticeTetrahedraVolumes.homogMatrix p₀ p₁ p₂ p₃).det)     (And       (∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) (σ : Equiv.Perm (Fin 4)),         Eq           (LatticeTetrahedraVolumes.sixVol (P (EquivLike.toFunLike.coe σ 0)) (P (EquivLike.toFunLike.coe σ 1))             (P (EquivLike.toFunLike.coe σ 2)) (P (EquivLike.toFunLike.coe σ 3)))           (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)))       (∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),         Int.instLTInt.lt 0 (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) → Function.Injective P)))",
+      "LatticeTetrahedraVolumes.signedSixVol_reflectX": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.reflectX n p₀)       (LatticeTetrahedraVolumes.reflectX n p₁) (LatticeTetrahedraVolumes.reflectX n p₂)       (LatticeTetrahedraVolumes.reflectX n p₃))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃))",
+      "LatticeTetrahedraVolumes.signedSixVol_reflectY": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.reflectY n p₀)       (LatticeTetrahedraVolumes.reflectY n p₁) (LatticeTetrahedraVolumes.reflectY n p₂)       (LatticeTetrahedraVolumes.reflectY n p₃))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃))",
+      "LatticeTetrahedraVolumes.signedSixVol_reflectZ": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.reflectZ n p₀)       (LatticeTetrahedraVolumes.reflectZ n p₁) (LatticeTetrahedraVolumes.reflectZ n p₂)       (LatticeTetrahedraVolumes.reflectZ n p₃))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃))",
+      "LatticeTetrahedraVolumes.signedSixVol_sum": "∀ {n : Nat} (fx fy fz : Fin 4 → Fin n → Int),   Eq     (LatticeTetrahedraVolumes.signedSixVol       { fst := Finset.univ.sum fun t => fx 0 t,         snd := { fst := Finset.univ.sum fun s => fy 0 s, snd := Finset.univ.sum fun r => fz 0 r } }       { fst := Finset.univ.sum fun t => fx 1 t,         snd := { fst := Finset.univ.sum fun s => fy 1 s, snd := Finset.univ.sum fun r => fz 1 r } }       { fst := Finset.univ.sum fun t => fx 2 t,         snd := { fst := Finset.univ.sum fun s => fy 2 s, snd := Finset.univ.sum fun r => fz 2 r } }       { fst := Finset.univ.sum fun t => fx 3 t,         snd := { fst := Finset.univ.sum fun s => fy 3 s, snd := Finset.univ.sum fun r => fz 3 r } })     (Finset.univ.sum fun t =>       Finset.univ.sum fun s =>         Finset.univ.sum fun r =>           LatticeTetrahedraVolumes.signedSixVol { fst := fx 0 t, snd := { fst := fy 0 s, snd := fz 0 r } }             { fst := fx 1 t, snd := { fst := fy 1 s, snd := fz 1 r } }             { fst := fx 2 t, snd := { fst := fy 2 s, snd := fz 2 r } }             { fst := fx 3 t, snd := { fst := fy 3 s, snd := fz 3 r } })",
+      "LatticeTetrahedraVolumes.signedSixVol_swapXY": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.swapXY p₀) (LatticeTetrahedraVolumes.swapXY p₁)       (LatticeTetrahedraVolumes.swapXY p₂) (LatticeTetrahedraVolumes.swapXY p₃))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃))",
+      "LatticeTetrahedraVolumes.signedSixVol_swapYZ": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.swapYZ p₀) (LatticeTetrahedraVolumes.swapYZ p₁)       (LatticeTetrahedraVolumes.swapYZ p₂) (LatticeTetrahedraVolumes.swapYZ p₃))     (Int.instNegInt.neg (LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃))",
+      "LatticeTetrahedraVolumes.sixVol_le_cube_add_prod": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     Int.instLEInt.le (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3))       (instHAdd.hAdd (instHPow.hPow n.cast 3)         (instHMul.hMul           (instHMul.hMul (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.xLevel n P)).cast             (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.yLevel n P)).cast)           (LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.zLevel n P)).cast))",
+      "LatticeTetrahedraVolumes.sixVol_permute": "∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) (σ : Equiv.Perm (Fin 4)),   Eq     (LatticeTetrahedraVolumes.sixVol (P (EquivLike.toFunLike.coe σ 0)) (P (EquivLike.toFunLike.coe σ 1))       (P (EquivLike.toFunLike.coe σ 2)) (P (EquivLike.toFunLike.coe σ 3)))     (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3))",
+      "LatticeTetrahedraVolumes.sixVol_pos_injective": "∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   Int.instLTInt.lt 0 (LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) → Function.Injective P",
+      "LatticeTetrahedraVolumes.sixVol_reflectX": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.reflectX n p₀) (LatticeTetrahedraVolumes.reflectX n p₁)       (LatticeTetrahedraVolumes.reflectX n p₂) (LatticeTetrahedraVolumes.reflectX n p₃))     (LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃)",
+      "LatticeTetrahedraVolumes.sixVol_reflectY": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.reflectY n p₀) (LatticeTetrahedraVolumes.reflectY n p₁)       (LatticeTetrahedraVolumes.reflectY n p₂) (LatticeTetrahedraVolumes.reflectY n p₃))     (LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃)",
+      "LatticeTetrahedraVolumes.sixVol_reflectZ": "∀ (n : Nat) (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.reflectZ n p₀) (LatticeTetrahedraVolumes.reflectZ n p₁)       (LatticeTetrahedraVolumes.reflectZ n p₂) (LatticeTetrahedraVolumes.reflectZ n p₃))     (LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃)",
+      "LatticeTetrahedraVolumes.sixVol_swapXY": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.swapXY p₀) (LatticeTetrahedraVolumes.swapXY p₁)       (LatticeTetrahedraVolumes.swapXY p₂) (LatticeTetrahedraVolumes.swapXY p₃))     (LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃)",
+      "LatticeTetrahedraVolumes.sixVol_swapYZ": "∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint),   Eq     (LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.swapYZ p₀) (LatticeTetrahedraVolumes.swapYZ p₁)       (LatticeTetrahedraVolumes.swapYZ p₂) (LatticeTetrahedraVolumes.swapYZ p₃))     (LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃)",
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": "∀ (n : Nat),   instLENat.le 5 n →     And       (∀ (v : Int),         Iff           (And (LatticeTetrahedraVolumes.IsAchievableSixVol n v)             (Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n) v))           (SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n) v))       (And (Eq (LatticeTetrahedraVolumes.topTenValues n).card 10)         (List.Pairwise (fun x1 x2 => GT.gt x1 x2) (LatticeTetrahedraVolumes.topTenList n)))",
+      "LatticeTetrahedraVolumes.topTenList_pairwise_gt": "∀ (n : Nat), instLENat.le 4 n → List.Pairwise (fun x1 x2 => GT.gt x1 x2) (LatticeTetrahedraVolumes.topTenList n)",
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": "∀ (n : Nat),   instLENat.le 4 n →     And (List.Pairwise (fun x1 x2 => GT.gt x1 x2) (LatticeTetrahedraVolumes.topTenList n))       (And (Eq (LatticeTetrahedraVolumes.topTenValues n).card 10)         (∀ (v : Int),           SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n) v →             Int.instLEInt.le (LatticeTetrahedraVolumes.volumeThreshold n) v))",
+      "LatticeTetrahedraVolumes.topTenValues_achievable": "∀ (n : Nat),   instLENat.le 2 n →     ∀ (v : Int),       SetLike.instMembership.mem (LatticeTetrahedraVolumes.topTenValues n) v →         LatticeTetrahedraVolumes.IsAchievableSixVol n v",
+      "LatticeTetrahedraVolumes.twoCount_flip_rev": "∀ {n : Nat} (L : Fin n → LatticeTetrahedraVolumes.Mask),   Eq     (LatticeTetrahedraVolumes.twoCount fun t =>       LatticeTetrahedraVolumes.flipMask (L ⟨instHSub.hSub (instHSub.hSub n 1) t.val, ⋯⟩))     (LatticeTetrahedraVolumes.twoCount L)",
+      "LatticeTetrahedraVolumes.twoCount_le": "∀ {n : Nat} (L : Fin n → LatticeTetrahedraVolumes.Mask), instLENat.le (LatticeTetrahedraVolumes.twoCount L) n",
+      "LatticeTetrahedraVolumes.xLevel_anti": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) {t₁ t₂ : Fin n},   instLEFin.le t₁ t₂ →     ∀ (i : Fin 4),       Eq (LatticeTetrahedraVolumes.xLevel n P t₂ i) Bool.true → Eq (LatticeTetrahedraVolumes.xLevel n P t₁ i) Bool.true",
+      "LatticeTetrahedraVolumes.xLevel_reflectX": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     ∀ (t : Fin n),       Eq (LatticeTetrahedraVolumes.xLevel n (fun i => LatticeTetrahedraVolumes.reflectX n (P i)) t)         (LatticeTetrahedraVolumes.flipMask           (LatticeTetrahedraVolumes.xLevel n P ⟨instHSub.hSub (instHSub.hSub n 1) t.val, ⋯⟩))",
+      "LatticeTetrahedraVolumes.yLevel_anti": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) {s₁ s₂ : Fin n},   instLEFin.le s₁ s₂ →     ∀ (i : Fin 4),       Eq (LatticeTetrahedraVolumes.yLevel n P s₂ i) Bool.true → Eq (LatticeTetrahedraVolumes.yLevel n P s₁ i) Bool.true",
+      "LatticeTetrahedraVolumes.yLevel_reflectY": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     ∀ (s : Fin n),       Eq (LatticeTetrahedraVolumes.yLevel n (fun i => LatticeTetrahedraVolumes.reflectY n (P i)) s)         (LatticeTetrahedraVolumes.flipMask           (LatticeTetrahedraVolumes.yLevel n P ⟨instHSub.hSub (instHSub.hSub n 1) s.val, ⋯⟩))",
+      "LatticeTetrahedraVolumes.zLevel_anti": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) {r₁ r₂ : Fin n},   instLEFin.le r₁ r₂ →     ∀ (i : Fin 4),       Eq (LatticeTetrahedraVolumes.zLevel n P r₂ i) Bool.true → Eq (LatticeTetrahedraVolumes.zLevel n P r₁ i) Bool.true",
+      "LatticeTetrahedraVolumes.zLevel_reflectZ": "∀ {n : Nat} (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint),   (∀ (i : Fin 4), LatticeTetrahedraVolumes.InCube n (P i)) →     ∀ (r : Fin n),       Eq (LatticeTetrahedraVolumes.zLevel n (fun i => LatticeTetrahedraVolumes.reflectZ n (P i)) r)         (LatticeTetrahedraVolumes.flipMask           (LatticeTetrahedraVolumes.zLevel n P ⟨instHSub.hSub (instHSub.hSub n 1) r.val, ⋯⟩))"
+    },
+    "verify_axiom_queries_count": 61,
+    "trusted_definition_surface": [
+      "LatticeTetrahedraVolumes.InCube (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.IsAchievableSixVol (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.LatticePoint (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.Mask (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.binDet (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.canonTet (LatticeTetrahedraVolumes.Witnesses)",
+      "LatticeTetrahedraVolumes.canonTet.match_1 (LatticeTetrahedraVolumes.Witnesses)",
+      "LatticeTetrahedraVolumes.canonX (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.canonX.match_1 (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.canonY (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.canonZ (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.edgeMatrix (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.flipMask (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.homogMatrix (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.homogMatrix_apply.match_1 (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.ind (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.isTopTenCoeff (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.maskCard (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.maskCard._proof_1 (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.pairsWithMax (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.polyC (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.polyQ (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.polyS1 (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.reflectX (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.reflectY (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.reflectZ (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.signedSixVol (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.sixVol (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.swapXY (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.swapYZ (LatticeTetrahedraVolumes.Basic)",
+      "LatticeTetrahedraVolumes.topTenList (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.topTenValues (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.twoCount (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.volumeThreshold (LatticeTetrahedraVolumes.Defs)",
+      "LatticeTetrahedraVolumes.xLevel (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.xLevel_reflectX._proof_2 (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.xTuples (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.yLevel (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.yTuples (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.zLevel (LatticeTetrahedraVolumes.LevelChain)",
+      "LatticeTetrahedraVolumes.zTuples (LatticeTetrahedraVolumes.LevelChain)"
+    ],
+    "custom_definition_count": 41,
+    "spec_comparator_checked": 16,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 10,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": "(∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint), LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃ = (LatticeTetrahedraVolumes.edgeMatrix p₀ p₁ p₂ p₃).det) ∧ (∀ (p₀ p₁ p₂ p₃ : LatticeTetrahedraVolumes.LatticePoint), LatticeTetrahedraVolumes.signedSixVol p₀ p₁ p₂ p₃ = (LatticeTetrahedraVolumes.homogMatrix p₀ p₁ p₂ p₃).det) ∧ (∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint) (σ : Equiv.Perm (Fin 4)), LatticeTetrahedraVolumes.sixVol (P (σ 0)) (P (σ 1)) (P (σ 2)) (P (σ 3)) = LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3)) ∧ ∀ (P : Fin 4 → LatticeTetrahedraVolumes.LatticePoint), 0 < LatticeTetrahedraVolumes.sixVol (P 0) (P 1) (P 2) (P 3) → Function.Injective P",
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": "∀ (n : ℕ), 4 ≤ n → List.Pairwise (fun (x1 x2 : ℤ) => x1 > x2) (LatticeTetrahedraVolumes.topTenList n) ∧ (LatticeTetrahedraVolumes.topTenValues n).card = 10 ∧ ∀ v ∈ LatticeTetrahedraVolumes.topTenValues n, LatticeTetrahedraVolumes.volumeThreshold n ≤ v",
+      "LatticeTetrahedraVolumes.topTenValues_achievable": "∀ (n : ℕ), 2 ≤ n → ∀ v ∈ LatticeTetrahedraVolumes.topTenValues n, LatticeTetrahedraVolumes.IsAchievableSixVol n v",
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": "∀ (n : ℕ), 5 ≤ n → ∀ (v : ℤ), LatticeTetrahedraVolumes.IsAchievableSixVol n v → LatticeTetrahedraVolumes.volumeThreshold n ≤ v → v ∈ LatticeTetrahedraVolumes.topTenValues n",
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": "∀ (n : ℕ), 5 ≤ n → (∀ (v : ℤ), LatticeTetrahedraVolumes.IsAchievableSixVol n v ∧ LatticeTetrahedraVolumes.volumeThreshold n ≤ v ↔ v ∈ LatticeTetrahedraVolumes.topTenValues n) ∧ (LatticeTetrahedraVolumes.topTenValues n).card = 10 ∧ List.Pairwise (fun (x1 x2 : ℤ) => x1 > x2) (LatticeTetrahedraVolumes.topTenList n)",
+      "LatticeTetrahedraVolumes.sharpness_at_four": "(∀ (v : ℤ), LatticeTetrahedraVolumes.IsAchievableSixVol 4 v ∧ LatticeTetrahedraVolumes.volumeThreshold 4 ≤ v ↔ v ∈ insert 82 (LatticeTetrahedraVolumes.topTenValues 4)) ∧ 82 ∉ LatticeTetrahedraVolumes.topTenValues 4 ∧ (insert 82 (LatticeTetrahedraVolumes.topTenValues 4)).card = 11 ∧ LatticeTetrahedraVolumes.volumeThreshold 4 ≤ 82 ∧ LatticeTetrahedraVolumes.IsAchievableSixVol 4 82"
+    },
+    "statement_sha256": {
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": "88268942a278573033deeeb840457832d5060a0f711f8ec5cccded5085d62ce7",
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": "09e8aaf775ba31ef5e3da57ec87a69bae421fd711e3e20a80304885169157911",
+      "LatticeTetrahedraVolumes.topTenValues_achievable": "d69aecf25d6d3544862ce1d31144aa6625497c46bbc7073c9b0fd1d3c078f44b",
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": "452814b7cf4be1e73285e2917e5fcc9be7d7ec5cc625b7ada6cd6e4e02a0120b",
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": "ef7a4bdb3d5230dd94718310fab9653859762ecd6ceca842450f319c5705e68a",
+      "LatticeTetrahedraVolumes.sharpness_at_four": "98f29ee356629756a5f95aceb9509085e410efc1f1d304a09909943a90e8fd27"
+    },
+    "binders": {
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": 0,
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": 2,
+      "LatticeTetrahedraVolumes.topTenValues_achievable": 4,
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": 5,
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": 2,
+      "LatticeTetrahedraVolumes.sharpness_at_four": 0
+    },
+    "witness_coverage": {
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": "inapplicable",
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": "required",
+      "LatticeTetrahedraVolumes.topTenValues_achievable": "required",
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": "required",
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": "required",
+      "LatticeTetrahedraVolumes.sharpness_at_four": "inapplicable"
+    },
+    "nonvacuity": {
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": "True",
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": "∃ (n : ℕ) (_ : 4 ≤ n), True",
+      "LatticeTetrahedraVolumes.topTenValues_achievable": "∃ (n : ℕ) (_ : 2 ≤ n) (v : ℤ) (_ : v ∈ LatticeTetrahedraVolumes.topTenValues n), True",
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": "∃ (n : ℕ) (_ : 5 ≤ n) (v : ℤ) (_ : LatticeTetrahedraVolumes.IsAchievableSixVol n v) (_ : LatticeTetrahedraVolumes.volumeThreshold n ≤ v), True",
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": "∃ (n : ℕ) (_ : 5 ≤ n), True",
+      "LatticeTetrahedraVolumes.sharpness_at_four": "True"
+    },
+    "witnesses": {
+      "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen": [
+        "LatticeTetrahedraVolumes.Sanity.achievable_ge_threshold_mem_topTen_nonvacuous"
+      ],
+      "LatticeTetrahedraVolumes.sharpness_at_four": [],
+      "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate": [],
+      "LatticeTetrahedraVolumes.ten_largest_volumes_classification": [
+        "LatticeTetrahedraVolumes.Sanity.ten_largest_volumes_classification_nonvacuous"
+      ],
+      "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card": [
+        "LatticeTetrahedraVolumes.Sanity.topTenList_strictly_decreasing_and_card_nonvacuous"
+      ],
+      "LatticeTetrahedraVolumes.topTenValues_achievable": [
+        "LatticeTetrahedraVolumes.Sanity.topTenValues_achievable_nonvacuous"
+      ]
+    },
+    "surface": [
+      "LatticeTetrahedraVolumes.sixVol",
+      "LatticeTetrahedraVolumes.signedSixVol",
+      "LatticeTetrahedraVolumes.LatticePoint",
+      "LatticeTetrahedraVolumes.homogMatrix",
+      "LatticeTetrahedraVolumes.edgeMatrix",
+      "LatticeTetrahedraVolumes.volumeThreshold",
+      "LatticeTetrahedraVolumes.topTenValues",
+      "LatticeTetrahedraVolumes.topTenList",
+      "LatticeTetrahedraVolumes.IsAchievableSixVol",
+      "LatticeTetrahedraVolumes.InCube"
+    ],
+    "domain_model_surface": [
+      "LatticeTetrahedraVolumes.sixVol",
+      "LatticeTetrahedraVolumes.signedSixVol",
+      "LatticeTetrahedraVolumes.LatticePoint",
+      "LatticeTetrahedraVolumes.homogMatrix",
+      "LatticeTetrahedraVolumes.edgeMatrix",
+      "LatticeTetrahedraVolumes.volumeThreshold",
+      "LatticeTetrahedraVolumes.topTenValues",
+      "LatticeTetrahedraVolumes.topTenList",
+      "LatticeTetrahedraVolumes.IsAchievableSixVol",
+      "LatticeTetrahedraVolumes.InCube"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.IsAchievableSixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_neg",
+        "statement": "¬LatticeTetrahedraVolumes.IsAchievableSixVol 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.IsAchievableSixVol",
+          "LatticeTetrahedraVolumes.volumeThreshold"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.achievable_ge_threshold_mem_topTen_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 5 ≤ n) (v : ℤ) (_ : LatticeTetrahedraVolumes.IsAchievableSixVol n v) (_ : LatticeTetrahedraVolumes.volumeThreshold n ≤ v), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.sixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_neg",
+        "statement": "LatticeTetrahedraVolumes.sixVol (0, 0, 0) (1, 0, 0) (2, 0, 0) (3, 0, 0) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.volumeThreshold"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_neg",
+        "statement": "LatticeTetrahedraVolumes.volumeThreshold 5 ≠ 176"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.volumeThreshold"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_pos",
+        "statement": "LatticeTetrahedraVolumes.volumeThreshold 5 = 175"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.signedSixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_neg_orientation",
+        "statement": "LatticeTetrahedraVolumes.signedSixVol (0, 0, 0) (0, 1, 0) (1, 0, 0) (0, 0, 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.homogMatrix"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_pos",
+        "statement": "LatticeTetrahedraVolumes.homogMatrix (1, 2, 3) (4, 5, 6) (7, 8, 9) (0, 1, 2) 1 2 = 5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.topTenList"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_pos",
+        "statement": "LatticeTetrahedraVolumes.topTenList 5 = [250, 225, 205, 200, 189, 185, 184, 180, 176, 175]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.LatticePoint",
+          "LatticeTetrahedraVolumes.sixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.signedSixVol_identities_and_nondegenerate_nonvacuous",
+        "statement": "∃ (p₀ : LatticeTetrahedraVolumes.LatticePoint) (p₁ : LatticeTetrahedraVolumes.LatticePoint) (p₂ : LatticeTetrahedraVolumes.LatticePoint) (p₃ : LatticeTetrahedraVolumes.LatticePoint) (_ : 0 < LatticeTetrahedraVolumes.sixVol p₀ p₁ p₂ p₃), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.IsAchievableSixVol",
+          "LatticeTetrahedraVolumes.volumeThreshold",
+          "LatticeTetrahedraVolumes.topTenValues"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sharpness_at_four_nonvacuous",
+        "statement": "∃ (v : ℤ) (_ : LatticeTetrahedraVolumes.IsAchievableSixVol 4 v) (_ : LatticeTetrahedraVolumes.volumeThreshold 4 ≤ v) (_ : v ∉ LatticeTetrahedraVolumes.topTenValues 4), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.topTenValues"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_neg",
+        "statement": "82 ∉ LatticeTetrahedraVolumes.topTenValues 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "LatticeTetrahedraVolumes.Sanity.topTenList_strictly_decreasing_and_card_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 4 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.InCube"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_high",
+        "statement": "¬LatticeTetrahedraVolumes.InCube 5 (0, 6, 5)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.InCube"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_low",
+        "statement": "¬LatticeTetrahedraVolumes.InCube 5 (-1, 0, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.topTenValues"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.topTenValues_achievable_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 2 ≤ n) (v : ℤ) (_ : v ∈ LatticeTetrahedraVolumes.topTenValues n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.InCube"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_inCube_pos",
+        "statement": "LatticeTetrahedraVolumes.InCube 5 (0, 3, 5)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.topTenList"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_neg",
+        "statement": "LatticeTetrahedraVolumes.topTenList 4 ≠ [128, 112, 100, 96, 91, 88, 87, 84, 82, 80]"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.IsAchievableSixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_pos",
+        "statement": "LatticeTetrahedraVolumes.IsAchievableSixVol 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.edgeMatrix"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_pos",
+        "statement": "LatticeTetrahedraVolumes.edgeMatrix (1, 2, 3) (2, 2, 3) (1, 5, 3) (1, 2, 7) 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.sixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_pos",
+        "statement": "LatticeTetrahedraVolumes.sixVol (0, 0, 0) (0, 1, 0) (1, 0, 0) (0, 0, 1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.homogMatrix"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_neg",
+        "statement": "LatticeTetrahedraVolumes.homogMatrix (1, 2, 3) (4, 5, 6) (7, 8, 9) (0, 1, 2) 0 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "LatticeTetrahedraVolumes.edgeMatrix"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_neg",
+        "statement": "LatticeTetrahedraVolumes.edgeMatrix (1, 2, 3) (2, 2, 3) (1, 5, 3) (1, 2, 7) 0 0 ≠ 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.signedSixVol"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_pos",
+        "statement": "LatticeTetrahedraVolumes.signedSixVol (0, 0, 0) (1, 0, 0) (0, 1, 0) (0, 0, 1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "LatticeTetrahedraVolumes.Sanity.ten_largest_volumes_classification_nonvacuous",
+        "statement": "∃ (n : ℕ) (_ : 5 ≤ n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "LatticeTetrahedraVolumes.topTenValues"
+        ],
+        "name": "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_pos",
+        "statement": "189 ∈ LatticeTetrahedraVolumes.topTenValues 5"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_inCube_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_pos",
+        "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_pos",
+        "LatticeTetrahedraVolumes.Sanity.sharpness_at_four_nonvacuous",
+        "LatticeTetrahedraVolumes.Sanity.signedSixVol_identities_and_nondegenerate_nonvacuous"
+      ],
+      "negative": [
+        "LatticeTetrahedraVolumes.Sanity.sanity_edgeMatrix_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_homogMatrix_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_high",
+        "LatticeTetrahedraVolumes.Sanity.sanity_inCube_neg_low",
+        "LatticeTetrahedraVolumes.Sanity.sanity_isAchievableSixVol_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_signedSixVol_neg_orientation",
+        "LatticeTetrahedraVolumes.Sanity.sanity_sixVol_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_topTenList_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_topTenValues_neg",
+        "LatticeTetrahedraVolumes.Sanity.sanity_volumeThreshold_neg"
+      ]
+    }
+  }
+}
