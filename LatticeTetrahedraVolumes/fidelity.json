@@ -41,7 +41,7 @@
     },
     {
       "claim_id": "C2",
-      "informal_statement": "Claim C2: for every n >= 2, all ten values in topTenValues n are achievable as sixVol of explicit lattice tetrahedra in {0,...,n}^3.",
+      "informal_statement": "Claim C2: for every n >= 2, every value v in the finite set topTenValues n taken by the ten formulas is achievable as sixVol of a lattice tetrahedron in {0,...,n}^3 (formula values can coincide, e.g., at n = 2 both the fourth and sixth formulas equal 8 so topTenValues 2 has 9 elements; the explicit parametric constructions are supplied as proof witnesses in Witnesses.lean).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,
@@ -74,7 +74,7 @@
     },
     {
       "claim_id": "C5",
-      "informal_statement": "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and explicitly achieved.",
+      "informal_statement": "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and achieved existentially by a lattice tetrahedron in {0,...,4}^3 (an explicit four-vertex witness is verified in Witnesses.lean via isAchievableSixVol_four_82).",
       "fidelity": "exact",
       "counts_as_lean": true,
       "is_main": true,

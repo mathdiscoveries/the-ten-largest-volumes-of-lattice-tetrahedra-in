@@ -6,7 +6,7 @@
       "path": "LatticeTetrahedraVolumes/fidelity.json",
       "source_sha256": "5b878d6dfd7c93ab138ea53ae41284fe6be191793fa284709777259337ceb6d9",
       "source_lines": 234,
-      "reader_sha256": "b61059cddbe7198b15ff7e0325b998b2ef1a7ed5fad78bfd1271895e3d14db27",
+      "reader_sha256": "abf0ad7f45caaf466c18398ac7075a0416c5aff12ef252618d2b685fa7268f54",
       "reader_lines": 196,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
@@ -20,18 +20,18 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "57bc537e6d97769afdc045c4e6f3f5b13edb8fd82b210a6e6d215dfb8a8f79f9",
-      "source_lines": 62,
-      "reader_sha256": "1f5354dd37008cf2991afa45ef1c5963837bd1d68126dd13513445a529c664e0",
-      "reader_lines": 64,
+      "source_sha256": "450108ed1a51ffe4a1347ff3c85773b89aac385d7e8fc3a4f44f11a97fd39418",
+      "source_lines": 64,
+      "reader_sha256": "065419b2c9313d136634a7892a2a2ae5000cbe13e7669885f97625a55366e2b4",
+      "reader_lines": 66,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "c666c3cd44f21c9994241c1c042c4760463b68f946820c6bea939c7ed88b0f8b",
-      "source_lines": 151,
-      "reader_sha256": "c9e8e5abe0345c0ae2f67370a8106a878081d0d9289e6e1f2030baa2ea338868",
-      "reader_lines": 150,
+      "source_sha256": "d282b5db7606832f3f473f6d36c9b8209884ffe2b82cb2bbd8486e160bd66828",
+      "source_lines": 153,
+      "reader_sha256": "ca13ac3afa831c6b7007cc8a1676e7a6d536d0c1cde35a44b10f8ce21e539014",
+      "reader_lines": 152,
       "summary": "standalone reader metadata export"
     }
   ]

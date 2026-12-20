@@ -22,7 +22,7 @@ denote $6$ times the Euclidean volume of the simplex $\operatorname{conv}\{P_0, 
    $$
    n(2n^2 - 3n + 2),\; (n - 1)(2n^2 - n + 1),\; n(n - 1)(2n - 1),\; (n - 1)^2(2n + 1),\; n^2(2n - 3).
    $$
-2. **Sharpness at $n = 4$ (`sharpness_at_four`, `C5`):** For $n = 4$ ($2n^3 - 3n^2 = 80$), the achievable values $v \ge 80$ form an exact **11-element** set consisting of the ten polynomial values $\{128, 112, 100, 96, 91, 88, 87, 84, 81, 80\}$ together with the extra value $82$ (realized by $(0,0,1), (4,0,4), (4,3,0), (2,4,4)$).
+2. **Sharpness at $n = 4$ (`sharpness_at_four`, `C5`):** For $n = 4$ ($2n^3 - 3n^2 = 80$), the achievable values $v \ge 80$ form an exact **11-element** set consisting of the ten polynomial values $\{128, 112, 100, 96, 91, 88, 87, 84, 81, 80\}$ together with the extra value $82$. The compared theorem `sharpness_at_four` asserts existence of a lattice tetrahedron in $\{0, \dots, 4\}^3$ realizing $82$; the explicit four-vertex witness $(0,0,1), (4,0,4), (4,3,0), (2,4,4)$ is verified in the library proof module `Witnesses.lean` via the unselected helper `isAchievableSixVol_four_82`.
 
 ## Compared Theorems (`comparator.json`)
 
@@ -30,10 +30,10 @@ denote $6$ times the Euclidean volume of the simplex $\operatorname{conv}\{P_0, 
 |---|---|---|
 | `C0` | `LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate` | $3 \times 3$ and $4 \times 4$ `Matrix.det` identities, $S_4$ vertex-permutation invariance, and injectivity of vertices whenever `sixVol > 0`. |
 | `C1` | `LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card` | For all $n \ge 4$, strict decreasing order, cardinality $10$, and $v \ge 2n^3 - 3n^2$ for all $v \in \mathrm{topTenValues}(n)$. |
-| `C2` | `LatticeTetrahedraVolumes.topTenValues_achievable` | For all $n \ge 2$, explicit parametric lattice tetrahedra in $\{0, \dots, n\}^3$ realizing all ten values. |
+| `C2` | `LatticeTetrahedraVolumes.topTenValues_achievable` | For all $n \ge 2$, every value $v \in \mathrm{topTenValues}(n)$ taken by the ten formulas is achievable as $\operatorname{sixVol}$ of a lattice tetrahedron in $\{0, \dots, n\}^3$ (formula values can coincide—at $n = 2$, the fourth and sixth formulas both equal $8$, so $\mathrm{topTenValues}(2)$ has $9$ distinct elements; explicit parametric constructions are supplied as proof witnesses in `Witnesses.lean`). |
 | `C3` | `LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen` | For all $n \ge 5$, every achievable $v \ge 2n^3 - 3n^2$ lies in $\mathrm{topTenValues}(n)$. |
 | `C4` | `LatticeTetrahedraVolumes.ten_largest_volumes_classification` | Full equivalence, cardinality $10$, and strict ordering for all $n \ge 5$. |
-| `C5` | `LatticeTetrahedraVolumes.sharpness_at_four` | Complete 11-element classification at $n = 4$ (`insert 82 (topTenValues 4)`). |
+| `C5` | `LatticeTetrahedraVolumes.sharpness_at_four` | Complete 11-element classification at $n = 4$ (`insert 82 (topTenValues 4)`), asserting existence of a lattice tetrahedron realizing $82$ (explicit witness tuple verified in `Witnesses.lean` via `isAchievableSixVol_four_82`). |
 
 ## Verification Scope
 
@@ -49,6 +49,8 @@ denote $6$ times the Euclidean volume of the simplex $\operatorname{conv}\{P_0, 
 - **Note on Palomar Comparator:** Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
 
 ## Prior Work and References
+
+The leading normalized volume $\operatorname{sixVol} = 2n^3$ (Euclidean volume $n^3/3$, attained by the regular inscribed tetrahedron on alternating corners of $[0, n]^3$) is the classical maximum volume of a tetrahedron in the $n$-cube—the 3D instance of Hadamard's maximal determinant bound on $\{0, 1\}$- and $\{\pm 1\}$-matrices (surveyed in Browne, Egan, Hegarty, and Ó Catháin 2021, Theorem 1, p. 2 and parallelepiped-volume interpretation, p. 5; see also the broader literature on largest $j$-simplices in $d$-cubes, e.g., M. Hudelson, V. Klee, and D. Larman, *Linear Algebra Appl.* 241–243 (1996), 519–598, whose paywalled full text is unread and noted from bibliographic metadata only). This formalization extends beyond the classical maximum $2n^3$ to classify the entire upper normalized volume spectrum down to the threshold $2n^3 - 3n^2$ for all $n \ge 5$ (and proves exact sharpness at $n = 4$).
 
 Background literature documenting empirical lattice-tetrahedron volume spectra, maximal determinant spectra, and low-volume lattice $3$-polytopes:
 
