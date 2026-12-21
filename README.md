@@ -1,4 +1,4 @@
-# The Ten Largest Volumes of Lattice Tetrahedra in the `n`-Cube (Lean 4 Formalization)
+# Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5) (Lean 4 Formalization)
 
 Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization proving all **6 of 6** compared theorems in `comparator.json` unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally contains the 6 Palomar Comparator `sorry` placeholders).
 
@@ -45,14 +45,19 @@ denote $6$ times the Euclidean volume of the simplex $\operatorname{conv}\{P_0, 
   ```
 - **Axiom checking:** `LatticeTetrahedraVolumes/Verify.lean` runs `#print axioms` on **61 explicitly listed theorems and lemmas** in `LatticeTetrahedraVolumes` (including all 6 compared theorems `C0`–`C5`), confirming only standard axioms `{propext, Classical.choice, Quot.sound}` and zero `sorryAx` / `Lean.ofReduceBool`.
 - **Specification sanity checks:** `LatticeTetrahedraVolumes/Sanity.lean` imports only `Challenge` and provides 6 nonvacuity checks (`C0`–`C5`) plus 19 standalone affirmative and negative calibration tests (25 standalone theorems in total) covering every project-local definition in `Challenge.lean`.
+- To replay the separate supporting proof for the rejected cubics after `lake build`, run `lake env lean RejectedMaximum.lean`. The theorem `LatticeTetrahedraVolumes.rejected_maximum_for_all_ge_four` is outside the six compared statements.
 - **Statement-fidelity audit:** Documented in `LatticeTetrahedraVolumes/fidelity.json`.
 - **Note on Palomar Comparator:** Mechanical Palomar Comparator verification runs in the Palomar submission pipeline after submission.
 
 ## Prior Work and References
 
-The leading normalized volume $\operatorname{sixVol} = 2n^3$ (Euclidean volume $n^3/3$, attained by the regular inscribed tetrahedron on alternating corners of $[0, n]^3$) is the classical maximum volume of a tetrahedron in the $n$-cube—the 3D instance of Hadamard's maximal determinant bound on $\{0, 1\}$- and $\{\pm 1\}$-matrices (surveyed in Browne, Egan, Hegarty, and Ó Catháin 2021, Theorem 1, p. 2 and parallelepiped-volume interpretation, p. 5; see also the broader literature on largest $j$-simplices in $d$-cubes, e.g., M. Hudelson, V. Klee, and D. Larman, *Linear Algebra Appl.* 241–243 (1996), 519–598, whose paywalled full text is unread and noted from bibliographic metadata only). This formalization extends beyond the classical maximum $2n^3$ to classify the entire upper normalized volume spectrum down to the threshold $2n^3 - 3n^2$ for all $n \ge 5$ (and proves exact sharpness at $n = 4$).
+The leading normalized volume $\operatorname{sixVol} = 2n^3$ (Euclidean volume $n^3/3$, attained by the regular inscribed tetrahedron on alternating corners of $[0, n]^3$) is the classical maximum volume of a tetrahedron in the 3D cube $\{0, \dots, n\}^3$—the 3D instance of Hadamard's maximal determinant bound on $\{0, 1\}$- and $\{\pm 1\}$-matrices (surveyed in Browne, Egan, Hegarty, and Ó Catháin 2021, Theorem 1, p. 2 and parallelepiped-volume interpretation, p. 5; see also the broader literature on largest $j$-simplices in $d$-cubes, e.g., M. Hudelson, V. Klee, and D. Larman, *Linear Algebra Appl.* 241–243 (1996), 519–598, whose paywalled full text is unread and noted from bibliographic metadata only). This formalization extends beyond the classical maximum $2n^3$ to classify the entire upper normalized volume spectrum down to the threshold $2n^3 - 3n^2$ for all $n \ge 5$ (and proves exact sharpness at $n = 4$).
 
-Background literature documenting empirical lattice-tetrahedron volume spectra, maximal determinant spectra, and low-volume lattice $3$-polytopes:
+A companion preprint and Lean 4 formalization (`LatticeTetrahedraDisplacement`, Tyler B. Hughes, *Displacement law for lattice tetrahedra in the cube: balanced-product maxima*, version 3, December 20, 2026, DOI `10.5281/zenodo.25465048`, <https://mathdiscoveries.org/results/displacement-law-for-lattice-tetrahedra-in-the-c>) proves the exact displacement-indexed maximum $M_n(s)$ across $0 \le s \le 6n - 3$ for all $n \ge 1$. Both findings were recorded on `2026-11-25`, and the displacement companion was archived prior to this revision; our formalization is complementary and self-contained without assuming discovery priority.
+
+Background literature documenting empirical lattice-tetrahedron volume spectra, maximal determinant spectra, low-volume lattice $3$-polytopes, and the companion displacement envelope:
+
+- T. B. Hughes (2026), *Displacement law for lattice tetrahedra in the cube: balanced-product maxima*, Research Preprint (version 3, December 20, 2026), DOI `10.5281/zenodo.25465048`, Lean 4 package `LatticeTetrahedraDisplacement` (<https://mathdiscoveries.org/results/displacement-law-for-lattice-tetrahedra-in-the-c>).
 
 - H. Pfoertner (2005), *Number of different volumes of tetrahedra with vertices in an $(n+1) \times (n+1) \times (n+1)$ grid*, OEIS A103657 (<https://oeis.org/A103657>).
 - H. Pfoertner (2005), *Smallest multiple of $1/6$ not occurring as the volume of a tetrahedron with vertices in an $(n+1) \times (n+1) \times (n+1)$ grid*, OEIS A103661 (<https://oeis.org/A103661>).

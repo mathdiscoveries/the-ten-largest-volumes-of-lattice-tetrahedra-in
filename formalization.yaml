@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "The Ten Largest Volumes of Lattice Tetrahedra in the n-Cube"
+  name: "Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5)"
   description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For every integer n >= 5, the integers v >= 2n^3 - 3n^2 arising as 6*volume = |det(P1-P0, P2-P0, P3-P0)| of a lattice tetrahedron with vertices in {0,...,n}^3 are exactly the ten strictly decreasing polynomials 2n^3, n^2(2n-1), n(n^2+(n-1)^2), 2n^2(n-1), n^3+(n-1)^3, n(2n^2-3n+2), (n-1)(2n^2-n+1), n(n-1)(2n-1), (n-1)^2(2n+1), and n^2(2n-3). The proof uses a multilinear level-chain decomposition over binary 4-vertex masks, universal chain-deficiency bounds for S >= 4, and a complete 436-case kernel-decided cubic classification for S <= 3, simultaneously proving sharpness at n = 4 where the achievable values >= 80 form an exact 11-element set including 82. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["52C07", "52B20", "11H06"]
 
 sources:
-  - title: "The Ten Largest Volumes of Lattice Tetrahedra in the n-Cube"
+  - title: "Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5)"
     authors:
       - "Tyler B. Hughes"
     id: "https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
@@ -101,8 +101,20 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Discrete & Computational Geometry (2020), doi:10.1007/s00454-020-00187-y; open-access arXiv:1811.03357v1 PDF read directly."
+  - title: "Displacement law for lattice tetrahedra in the cube: balanced-product maxima"
+    authors:
+      - "Tyler B. Hughes"
+    id: "doi:10.5281/zenodo.25465048"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25465048"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion research preprint (version 3, December 20, 2026; archived PDF SHA-256 30a0a0ce0b7dabf95d7316002acdf4f6c540a183b883554f0da99b868ec943c6; verified from supplied archived version 3 text without live network fetch). Both findings were recorded on 2026-11-25, and the displacement companion was archived prior to this revision; proves the displacement-indexed maximum M_n(s) for 0 <= s <= 6n - 3 in Lean 4 package LatticeTetrahedraDisplacement, complementary to this formalization's self-contained upper-window classification."
 
-related_formalizations: []
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.25465048"
+    relationship: independent
+    note: "Complementary companion Lean 4 formalization LatticeTetrahedraDisplacement (preprint version 3 archived December 20, 2026 at DOI 10.5281/zenodo.25465048; both findings recorded 2026-11-25) proving the exact taxicab-displacement volume envelope M_n(s) for 0 <= s <= 6n - 3."
 
 status:
   scope: "Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems in comparator.json unconditionally (zero external Lean barriers; LatticeTetrahedraVolumes/Verify.lean checks axioms on 61 explicitly listed theorems and lemmas in LatticeTetrahedraVolumes, including all 6 compared theorems; LatticeTetrahedraVolumes/Sanity.lean provides 6 hypothesis-satisfiability witnesses covering all 6 compared theorems plus standalone positive and negative tests covering all specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders)."
@@ -149,4 +161,4 @@ alignment:
     - name: "sharpness_at_four"
       informal: "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and achieved existentially by a lattice tetrahedron in {0,...,4}^3 (an explicit four-vertex witness is verified in Witnesses.lean via isAchievableSixVol_four_82)."
 
-acknowledgements: "Built on Lean 4 and Mathlib. The leading value sixVol = 2n^3 is the classical maximum volume of a tetrahedron in the n-cube (3D case of Hadamard's maximal determinant bound surveyed in Browne, Egan, Hegarty, and O Cathain 2021; broader largest-simplex-in-cube background in Hudelson, Klee, and Larman 1996, bibliographic metadata only, full text unread); this formalization classifies the full upper spectrum down to 2n^3 - 3n^2 for all n >= 5."
+acknowledgements: "Built on Lean 4 and Mathlib. The leading value sixVol = 2n^3 is the classical maximum volume of a tetrahedron in the 3D cube {0,...,n}^3 (3D case of Hadamard's maximal determinant bound surveyed in Browne, Egan, Hegarty, and O Cathain 2021; broader largest-simplex-in-cube background in Hudelson, Klee, and Larman 1996, bibliographic metadata only, full text unread); this formalization classifies the full upper spectrum down to 2n^3 - 3n^2 for all n >= 5."

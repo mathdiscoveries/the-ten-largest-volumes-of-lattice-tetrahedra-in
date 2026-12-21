@@ -5,7 +5,7 @@
       "orcid": "https://orcid.org/0000-0001-6221-9014"
     }
   ],
-  "title": "The Ten Largest Volumes of Lattice Tetrahedra in the n-Cube",
+  "title": "Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5)",
   "description": "Standalone Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems unconditionally (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 6 Palomar Comparator sorry placeholders, zero native_decide, zero external Lean barriers, standard axioms only): for every integer n >= 5, the integers v >= 2n^3 - 3n^2 arising as 6*volume = |det(P1-P0, P2-P0, P3-P0)| of a lattice tetrahedron with vertices in {0,...,n}^3 are exactly the ten strictly decreasing polynomials 2n^3, n^2(2n-1), n(n^2+(n-1)^2), 2n^2(n-1), n^3+(n-1)^3, n(2n^2-3n+2), (n-1)(2n^2-n+1), n(n-1)(2n-1), (n-1)^2(2n+1), and n^2(2n-3), and the threshold n >= 5 is sharp because at n = 4 there are exactly eleven achievable values >= 80, namely those ten values together with 82. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in",
   "upload_type": "software",
   "access_right": "open",
@@ -18,12 +18,17 @@
     "lattice polytopes",
     "lattice tetrahedra",
     "determinant spectrum",
-    "n-cube"
+    "3D cube"
   ],
   "related_identifiers": [
     {
       "identifier": "https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in",
       "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25465048",
+      "relation": "references",
       "resource_type": "other"
     }
   ],
