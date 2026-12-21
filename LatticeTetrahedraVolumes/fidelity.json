@@ -3,7 +3,7 @@
   "target": "LatticeTetrahedraVolumes",
   "spec_module": "Challenge",
   "spec_sha256": "f8dba17d3361ea856c5773c5ede9a7e4aa87abb8ff3c9e0c2e4027af34620074",
-  "sources_sha256": "a7ca5ee86646317a3d372c62000537f2cd93fb810d0dfef768389533ee27f0a8",
+  "sources_sha256": "15ce1f10911c460b69b5fd584bf9ca00fc9ae4e9ee994d83ca45a2ff2b192d32",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
@@ -192,5 +192,6 @@
       "fidelity": "exact",
       "notes": "The specified cutoff is the tenth polynomial n²(2n − 3). Its inclusive use preserves the last value, including 80 at n = 4."
     }
-  ]
+  ],
+  "shipped_source_files": 7
 }

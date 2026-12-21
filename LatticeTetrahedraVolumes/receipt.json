@@ -59,12 +59,12 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "LatticeTetrahedraVolumes/Sanity.lean",
   "source_files": 7,
-  "sources_sha256": "a7ca5ee86646317a3d372c62000537f2cd93fb810d0dfef768389533ee27f0a8",
+  "sources_sha256": "15ce1f10911c460b69b5fd584bf9ca00fc9ae4e9ee994d83ca45a2ff2b192d32",
   "per_file_sha256": {
     "LatticeTetrahedraVolumes.lean": "bc6ba7e1324e0d7371c576412b9d573351ce27608a548fd92d1623828e55efac",
     "LatticeTetrahedraVolumes/Basic.lean": "9ab6487af26403497f2415560c7373420f7c362e0461fd90d7f457bd88a64d63",
     "LatticeTetrahedraVolumes/Defs.lean": "e7437fe71b25fda3769290b3a1bee2d7987550d0d9a24bf24ed80c2fd6066bf2",
-    "LatticeTetrahedraVolumes/LevelChain.lean": "07ce61e9fb5580ce610012e7b66f34b797a704f75c8d0962216391c392b12b19",
+    "LatticeTetrahedraVolumes/LevelChain.lean": "549454500e95879d4f35509cee62f4cade45326aa98287f037ba150a78f869d9",
     "LatticeTetrahedraVolumes/Sanity.lean": "828e113d7b3b8c48b24a0bbdf8a362f4887fa365100a722c795384c57e862fc4",
     "LatticeTetrahedraVolumes/Verify.lean": "3c8c728bc1bdca9cd2eb99a7b5f1edf1d5320e565815774c2bf570fcae850949",
     "LatticeTetrahedraVolumes/Witnesses.lean": "3dda9954cc2bee47d251a0cb1b9c7efa4e2d97876ac8cccc01bcd4ac9f70281a"
@@ -74,7 +74,7 @@
     "LatticeTetrahedraVolumes.lean": "bc6ba7e1324e0d7371c576412b9d573351ce27608a548fd92d1623828e55efac",
     "LatticeTetrahedraVolumes/Basic.lean": "9ab6487af26403497f2415560c7373420f7c362e0461fd90d7f457bd88a64d63",
     "LatticeTetrahedraVolumes/Defs.lean": "e7437fe71b25fda3769290b3a1bee2d7987550d0d9a24bf24ed80c2fd6066bf2",
-    "LatticeTetrahedraVolumes/LevelChain.lean": "07ce61e9fb5580ce610012e7b66f34b797a704f75c8d0962216391c392b12b19",
+    "LatticeTetrahedraVolumes/LevelChain.lean": "549454500e95879d4f35509cee62f4cade45326aa98287f037ba150a78f869d9",
     "LatticeTetrahedraVolumes/Witnesses.lean": "3dda9954cc2bee47d251a0cb1b9c7efa4e2d97876ac8cccc01bcd4ac9f70281a",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "ce6f414a6bb9a7ee189392bc10126de56f5067876e1132735d90fc93ac49b528"

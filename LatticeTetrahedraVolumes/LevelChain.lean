@@ -28,12 +28,19 @@ Decomposes every lattice tetrahedron `P : Fin 4 → {0, ..., n}³` into decreasi
    `canonX = {1, 2}`, `canonY = {2, 3}`, `canonZ = {1, 3}`).
 2. Each decreasing chain contains at most one 2-element mask, giving the universal bound
    `sixVol P ≤ n³ + p · q · r`, where `p = n - a`, `q = n - b`, `r = n - c`.
-3. For deficiency `a + b + c ≥ 4`, `p · q · r ≤ (n - 1)²(n - 2)`, which forces
+3. For every `n ≥ 4`, the cutoff `2n³ - 3n²` exceeds `n³`. Whenever `sixVol P ≥ 2n³ - 3n²`,
+   the `n³`-term level sum cannot have `|binDet| ≤ 1` everywhere, forcing at least one
+   regular level triple `(t₀, s₀, r₀)` with `|binDet| = 2`
+   (`exists_regular_level_of_gt_cube`).
+4. For deficiency `a + b + c ≥ 4`, `p · q · r ≤ (n - 1)²(n - 2)`, which forces
    `sixVol P < 2n³ - 3n²` for all `n ≥ 5` and `sixVol P ≤ 82` for `n = 4`.
-4. For deficiency `a + b + c ≤ 3`, sorting axes `a ≥ b ≥ c` reduces to 436 explicit
-   displacement triples in `{0, 1, 2, 3}`, verified by pure-kernel `decide` to yield either
-   one of the ten polynomials in `topTenValues n` or a value strictly below `2n³ - 3n²` for
-   every `n ≥ 4`.
+5. For deficiency `a + b + c ≤ 3` with `sixVol P ≥ 2n³ - 3n²`, cube reflections and an `S₄`
+   vertex relabeling send the forced `|binDet| = 2` triple to the canonical masks
+   `(canonX, canonY, canonZ)` (fixing the unique 2-element mask on each axis while
+   preserving `sixVol` and the deficiencies `a, b, c`); canonical axis swaps then sort
+   `a ≥ b ≥ c`, reducing to 436 explicit displacement triples in `{0, 1, 2, 3}`, verified by
+   pure-kernel `decide` to yield either one of the ten polynomials in `topTenValues n` or a
+   value strictly below `2n³ - 3n²` for every `n ≥ 4`.
 
 This proves Claims `C3`, `C4`, and `C5` unconditionally.
 -/
@@ -1153,7 +1160,9 @@ private lemma mem_topTen_of_canon {n : ℕ} (hn : 4 ≤ n) (P : Fin 4 → Lattic
         (by rw [hSv, hRv, hQv]; exact hge)
 
 /-- Unified deficiency-`≤ 3` classification for every `n ≥ 4`: any lattice tetrahedron with
-total deficiency `≤ 3` and `sixVol ≥ 2n³ - 3n²` has `sixVol ∈ topTenValues n`. -/
+a forced regular level triple `|binDet| = 2`, total deficiency `≤ 3`, and
+`sixVol ≥ 2n³ - 3n²` reduces via cube reflections, `S₄` vertex relabeling to
+`(canonX, canonY, canonZ)`, and canonical axis sorting to `sixVol ∈ topTenValues n`. -/
 lemma mem_topTen_of_deficiency_le_three {n : ℕ} (hn : 4 ≤ n) (P : Fin 4 → LatticePoint)
     (hP : ∀ i, InCube n (P i))
     {t₀ s₀ r₀ : Fin n}
