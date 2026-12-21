@@ -4,15 +4,15 @@
   "files": [
     {
       "path": "LatticeTetrahedraVolumes/fidelity.json",
-      "source_sha256": "5b878d6dfd7c93ab138ea53ae41284fe6be191793fa284709777259337ceb6d9",
+      "source_sha256": "95080261245f7250bf1514aa163fdaa8983cca1dcd992c7ddef15864260621af",
       "source_lines": 234,
-      "reader_sha256": "abf0ad7f45caaf466c18398ac7075a0416c5aff12ef252618d2b685fa7268f54",
+      "reader_sha256": "7570b52e1a70b6fe332fa156780298826d63b43faed136e68f147274aadf0ee1",
       "reader_lines": 196,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "LatticeTetrahedraVolumes/receipt.json",
-      "source_sha256": "841ab89df7a9f46ab08b46bc208c40e33cf4f275421a9bd587d964a727e54b6f",
+      "source_sha256": "0e4804f88622de40ff9d39ea5f0a6b633ccfdf45cf8749ccc1dc6b4b701b9170",
       "source_lines": 1303,
       "reader_sha256": "fec8fcb86742b317d4c441a835faf34b138ee1688a152a6dc85222164bf41ade",
       "reader_lines": 1179,

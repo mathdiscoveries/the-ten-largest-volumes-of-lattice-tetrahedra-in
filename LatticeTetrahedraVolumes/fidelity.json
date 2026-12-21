@@ -168,7 +168,7 @@
     {
       "decl": "LatticeTetrahedraVolumes.topTenList",
       "discipline": "pure-math",
-      "canonical_reference": "Hudelson, Klee, and Larman, Largest j-simplices in d-cubes, Linear Algebra and its Applications 241–243 (1996), 519–598.",
+      "canonical_reference": "Section 1 / Defs.lean (ordered top-ten polynomial list)",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
@@ -177,7 +177,7 @@
     {
       "decl": "LatticeTetrahedraVolumes.topTenValues",
       "discipline": "pure-math",
-      "canonical_reference": "Hudelson, Klee, and Larman, Largest j-simplices in d-cubes, Linear Algebra and its Applications 241–243 (1996), 519–598.",
+      "canonical_reference": "Section 1 / Defs.lean (top-ten finite set)",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
@@ -186,7 +186,7 @@
     {
       "decl": "LatticeTetrahedraVolumes.volumeThreshold",
       "discipline": "pure-math",
-      "canonical_reference": "Hudelson, Klee, and Larman, Largest j-simplices in d-cubes, Linear Algebra and its Applications 241–243 (1996), 519–598.",
+      "canonical_reference": "Section 1 / Defs.lean (upper-window threshold)",
       "restrictions": [],
       "stated_in": [],
       "fidelity": "exact",
