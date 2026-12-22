@@ -22,6 +22,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25508948",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in",
       "relation": "isSupplementTo",
       "resource_type": "other"
