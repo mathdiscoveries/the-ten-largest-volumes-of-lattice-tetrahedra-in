@@ -1,0 +1,974 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "bin_total_4096",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_anchored_512",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bin_abs2_forces_card2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sorted_436_taylor_and_det",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rejected_dominated_by_R_for_all_n_ge_4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "distinct_polys_21",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unit111_orbit_decomp",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "explicit_witnesses_n2_to_n25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "sharp_n4_bound_equality",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exhaustive_spectrum_n1_to_n6_matches_oeis_and_theorems",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "witness_check_max_n",
+      "note": "input_param: Upper n in explicit witness verification loop",
+      "raw": "25"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "bin_anchored_abs2": {
+      "auxiliary": false,
+      "key": "bin_anchored_abs2",
+      "note": "Anchored binary triples with |d(X,Y,Z)| = 2",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "bin_count_abs1": {
+      "auxiliary": false,
+      "key": "bin_count_abs1",
+      "note": "Binary triples with |d(X,Y,Z)| = 1",
+      "ratio": null,
+      "raw": "1344",
+      "tex": "1344",
+      "word": "one thousand three hundred forty-four"
+    },
+    "bin_count_abs2": {
+      "auxiliary": false,
+      "key": "bin_count_abs2",
+      "note": "Binary triples with |d(X,Y,Z)| = 2",
+      "ratio": null,
+      "raw": "48",
+      "tex": "48",
+      "word": "forty-eight"
+    },
+    "bin_count_zero": {
+      "auxiliary": false,
+      "key": "bin_count_zero",
+      "note": "Binary triples with d(X,Y,Z) = 0",
+      "ratio": null,
+      "raw": "2704",
+      "tex": "2704",
+      "word": "two thousand seven hundred four"
+    },
+    "bin_triples_anchored": {
+      "auxiliary": false,
+      "key": "bin_triples_anchored",
+      "note": "Anchored binary mask triples with vertex 0 at origin",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "bin_triples_total": {
+      "auxiliary": false,
+      "key": "bin_triples_total",
+      "note": "Total binary mask triples in ({0,1}^4)^3",
+      "ratio": null,
+      "raw": "4096",
+      "tex": "4096",
+      "word": "four thousand ninety-six"
+    },
+    "distinct_polys_rejected": {
+      "auxiliary": false,
+      "key": "distinct_polys_rejected",
+      "note": "Rejected polynomials with S1 in {4,5,6}",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "distinct_polys_top": {
+      "auxiliary": false,
+      "key": "distinct_polys_top",
+      "note": "Polynomials >= 2n^3 - 3n^2 (S1 <= 3)",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "distinct_polys_total": {
+      "auxiliary": false,
+      "key": "distinct_polys_total",
+      "note": "Distinct cubic polynomials across all 436 triples",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "max_rej_val_at4": {
+      "auxiliary": false,
+      "key": "max_rej_val_at4",
+      "note": "Maximum rejected S <= 3 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "75",
+      "tex": "75",
+      "word": "seventy-five"
+    },
+    "max_rej_val_at5": {
+      "auxiliary": false,
+      "key": "max_rej_val_at5",
+      "note": "Maximum rejected S <= 3 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "164",
+      "tex": "164",
+      "word": "one hundred sixty-four"
+    },
+    "maxvol_n2": {
+      "auxiliary": false,
+      "key": "maxvol_n2",
+      "note": "Maximum normalized volume 2n^3 at n = 2",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "maxvol_n3": {
+      "auxiliary": false,
+      "key": "maxvol_n3",
+      "note": "Maximum normalized volume 2n^3 at n = 3",
+      "ratio": null,
+      "raw": "54",
+      "tex": "54",
+      "word": "fifty-four"
+    },
+    "maxvol_n4": {
+      "auxiliary": false,
+      "key": "maxvol_n4",
+      "note": "Maximum normalized volume 2n^3 at n = 4",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "maxvol_n5": {
+      "auxiliary": false,
+      "key": "maxvol_n5",
+      "note": "Maximum normalized volume 2n^3 at n = 5",
+      "ratio": null,
+      "raw": "250",
+      "tex": "250",
+      "word": "two hundred fifty"
+    },
+    "maxvol_n6": {
+      "auxiliary": false,
+      "key": "maxvol_n6",
+      "note": "Maximum normalized volume 2n^3 at n = 6",
+      "ratio": null,
+      "raw": "432",
+      "tex": "432",
+      "word": "four hundred thirty-two"
+    },
+    "sharp_count_n4": {
+      "auxiliary": false,
+      "key": "sharp_count_n4",
+      "note": "Count of achievable normalized volumes >= 80 at n = 4",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "sharp_extra_val": {
+      "auxiliary": false,
+      "key": "sharp_extra_val",
+      "note": "Extra achievable normalized volume >= 80 at n = 4",
+      "ratio": null,
+      "raw": "82",
+      "tex": "82",
+      "word": "eighty-two"
+    },
+    "sharp_ncube_n4": {
+      "auxiliary": false,
+      "key": "sharp_ncube_n4",
+      "note": "n^3 term for the n = 4 sharpness witness",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "sharp_pqr_n4": {
+      "auxiliary": false,
+      "key": "sharp_pqr_n4",
+      "note": "Cardinality-2 triple product p*q*r for the n = 4 sharpness witness",
+      "ratio": null,
+      "raw": "18",
+      "tex": "18",
+      "word": "eighteen"
+    },
+    "sorted_triples_000": {
+      "auxiliary": false,
+      "key": "sorted_triples_000",
+      "note": "Sorted triples for (a,b,c)=(0,0,0)",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "sorted_triples_100": {
+      "auxiliary": false,
+      "key": "sorted_triples_100",
+      "note": "Sorted triples for (a,b,c)=(1,0,0)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "sorted_triples_110": {
+      "auxiliary": false,
+      "key": "sorted_triples_110",
+      "note": "Sorted triples for (a,b,c)=(1,1,0)",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "sorted_triples_111": {
+      "auxiliary": false,
+      "key": "sorted_triples_111",
+      "note": "Sorted triples for (a,b,c)=(1,1,1)",
+      "ratio": null,
+      "raw": "216",
+      "tex": "216",
+      "word": "two hundred sixteen"
+    },
+    "sorted_triples_200": {
+      "auxiliary": false,
+      "key": "sorted_triples_200",
+      "note": "Sorted triples for (a,b,c)=(2,0,0)",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "sorted_triples_210": {
+      "auxiliary": false,
+      "key": "sorted_triples_210",
+      "note": "Sorted triples for (a,b,c)=(2,1,0)",
+      "ratio": null,
+      "raw": "114",
+      "tex": "114",
+      "word": "one hundred fourteen"
+    },
+    "sorted_triples_300": {
+      "auxiliary": false,
+      "key": "sorted_triples_300",
+      "note": "Sorted triples for (a,b,c)=(3,0,0)",
+      "ratio": null,
+      "raw": "44",
+      "tex": "44",
+      "word": "forty-four"
+    },
+    "sorted_triples_total": {
+      "auxiliary": false,
+      "key": "sorted_triples_total",
+      "note": "Total sorted displacement triples with a+b+c <= 3",
+      "ratio": null,
+      "raw": "436",
+      "tex": "436",
+      "word": "four hundred thirty-six"
+    },
+    "spec_above_thresh_n2": {
+      "auxiliary": false,
+      "key": "spec_above_thresh_n2",
+      "note": "Achievable 6*vol >= 2n^3 - 3n^2 at n = 2",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "spec_above_thresh_n3": {
+      "auxiliary": false,
+      "key": "spec_above_thresh_n3",
+      "note": "Achievable 6*vol >= 2n^3 - 3n^2 at n = 3",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "spec_above_thresh_n4": {
+      "auxiliary": false,
+      "key": "spec_above_thresh_n4",
+      "note": "Achievable 6*vol >= 2n^3 - 3n^2 at n = 4",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "spec_above_thresh_n5": {
+      "auxiliary": false,
+      "key": "spec_above_thresh_n5",
+      "note": "Achievable 6*vol >= 2n^3 - 3n^2 at n = 5",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "spec_above_thresh_n6": {
+      "auxiliary": false,
+      "key": "spec_above_thresh_n6",
+      "note": "Achievable 6*vol >= 2n^3 - 3n^2 at n = 6",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "spec_distinct_n1": {
+      "auxiliary": false,
+      "key": "spec_distinct_n1",
+      "note": "Distinct 6*vol in {0,...,1}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "spec_distinct_n2": {
+      "auxiliary": false,
+      "key": "spec_distinct_n2",
+      "note": "Distinct 6*vol in {0,...,2}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "spec_distinct_n3": {
+      "auxiliary": false,
+      "key": "spec_distinct_n3",
+      "note": "Distinct 6*vol in {0,...,3}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "spec_distinct_n4": {
+      "auxiliary": false,
+      "key": "spec_distinct_n4",
+      "note": "Distinct 6*vol in {0,...,4}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "90",
+      "tex": "90",
+      "word": "ninety"
+    },
+    "spec_distinct_n5": {
+      "auxiliary": false,
+      "key": "spec_distinct_n5",
+      "note": "Distinct 6*vol in {0,...,5}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "178",
+      "tex": "178",
+      "word": "one hundred seventy-eight"
+    },
+    "spec_distinct_n6": {
+      "auxiliary": false,
+      "key": "spec_distinct_n6",
+      "note": "Distinct 6*vol in {0,...,6}^3 incl. 0 (OEIS A103657)",
+      "ratio": null,
+      "raw": "309",
+      "tex": "309",
+      "word": "three hundred nine"
+    },
+    "spec_eleventh_actual_n5": {
+      "auxiliary": false,
+      "key": "spec_eleventh_actual_n5",
+      "note": "Exhaustively verified 11th largest 6*vol at n = 5",
+      "ratio": null,
+      "raw": "173",
+      "tex": "173",
+      "word": "one hundred seventy-three"
+    },
+    "spec_eleventh_actual_n6": {
+      "auxiliary": false,
+      "key": "spec_eleventh_actual_n6",
+      "note": "Exhaustively verified 11th largest 6*vol at n = 6",
+      "ratio": null,
+      "raw": "316",
+      "tex": "316",
+      "word": "three hundred sixteen"
+    },
+    "spec_first_gap_n2": {
+      "auxiliary": false,
+      "key": "spec_first_gap_n2",
+      "note": "Smallest missing 6*vol in {0,...,2}^3 (OEIS A103661)",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "spec_first_gap_n3": {
+      "auxiliary": false,
+      "key": "spec_first_gap_n3",
+      "note": "Smallest missing 6*vol in {0,...,3}^3 (OEIS A103661)",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "spec_first_gap_n4": {
+      "auxiliary": false,
+      "key": "spec_first_gap_n4",
+      "note": "Smallest missing 6*vol in {0,...,4}^3 (OEIS A103661)",
+      "ratio": null,
+      "raw": "77",
+      "tex": "77",
+      "word": "seventy-seven"
+    },
+    "spec_first_gap_n5": {
+      "auxiliary": false,
+      "key": "spec_first_gap_n5",
+      "note": "Smallest missing 6*vol in {0,...,5}^3 (OEIS A103661)",
+      "ratio": null,
+      "raw": "154",
+      "tex": "154",
+      "word": "one hundred fifty-four"
+    },
+    "spec_first_gap_n6": {
+      "auxiliary": false,
+      "key": "spec_first_gap_n6",
+      "note": "Smallest missing 6*vol in {0,...,6}^3 (OEIS A103661)",
+      "ratio": null,
+      "raw": "257",
+      "tex": "257",
+      "word": "two hundred fifty-seven"
+    },
+    "spec_lower_gaps_n5": {
+      "auxiliary": false,
+      "key": "spec_lower_gaps_n5",
+      "note": "Missing integers strictly below T(5) = 2n^3 - 3n^2",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "spec_lower_gaps_n6": {
+      "auxiliary": false,
+      "key": "spec_lower_gaps_n6",
+      "note": "Missing integers strictly below T(6) = 2n^3 - 3n^2",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    },
+    "spec_top_gaps_n2": {
+      "auxiliary": false,
+      "key": "spec_top_gaps_n2",
+      "note": "Missing integers in [2n^3 - 3n^2, 2n^3] at n = 2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "spec_top_gaps_n3": {
+      "auxiliary": false,
+      "key": "spec_top_gaps_n3",
+      "note": "Missing integers in [2n^3 - 3n^2, 2n^3] at n = 3",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "spec_top_gaps_n4": {
+      "auxiliary": false,
+      "key": "spec_top_gaps_n4",
+      "note": "Missing integers in [2n^3 - 3n^2, 2n^3] at n = 4",
+      "ratio": null,
+      "raw": "38",
+      "tex": "38",
+      "word": "thirty-eight"
+    },
+    "spec_top_gaps_n5": {
+      "auxiliary": false,
+      "key": "spec_top_gaps_n5",
+      "note": "Missing integers in [2n^3 - 3n^2, 2n^3] at n = 5",
+      "ratio": null,
+      "raw": "66",
+      "tex": "66",
+      "word": "sixty-six"
+    },
+    "spec_top_gaps_n6": {
+      "auxiliary": false,
+      "key": "spec_top_gaps_n6",
+      "note": "Missing integers in [2n^3 - 3n^2, 2n^3] at n = 6",
+      "ratio": null,
+      "raw": "99",
+      "tex": "99",
+      "word": "ninety-nine"
+    },
+    "spec_total_gaps_n2": {
+      "auxiliary": false,
+      "key": "spec_total_gaps_n2",
+      "note": "Total missing integers in [0, 2n^3] at n = 2",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "spec_total_gaps_n3": {
+      "auxiliary": false,
+      "key": "spec_total_gaps_n3",
+      "note": "Total missing integers in [0, 2n^3] at n = 3",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "spec_total_gaps_n4": {
+      "auxiliary": false,
+      "key": "spec_total_gaps_n4",
+      "note": "Total missing integers in [0, 2n^3] at n = 4",
+      "ratio": null,
+      "raw": "39",
+      "tex": "39",
+      "word": "thirty-nine"
+    },
+    "spec_total_gaps_n5": {
+      "auxiliary": false,
+      "key": "spec_total_gaps_n5",
+      "note": "Total missing integers in [0, 2n^3] at n = 5",
+      "ratio": null,
+      "raw": "73",
+      "tex": "73",
+      "word": "seventy-three"
+    },
+    "spec_total_gaps_n6": {
+      "auxiliary": false,
+      "key": "spec_total_gaps_n6",
+      "note": "Total missing integers in [0, 2n^3] at n = 6",
+      "ratio": null,
+      "raw": "124",
+      "tex": "124",
+      "word": "one hundred twenty-four"
+    },
+    "thresh_n3": {
+      "auxiliary": false,
+      "key": "thresh_n3",
+      "note": "Threshold 2n^3 - 3n^2 at n = 3",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "thresh_n4": {
+      "auxiliary": false,
+      "key": "thresh_n4",
+      "note": "Threshold 2n^3 - 3n^2 at n = 4",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "thresh_n5": {
+      "auxiliary": false,
+      "key": "thresh_n5",
+      "note": "Threshold 2n^3 - 3n^2 at n = 5",
+      "ratio": null,
+      "raw": "175",
+      "tex": "175",
+      "word": "one hundred seventy-five"
+    },
+    "thresh_n6": {
+      "auxiliary": false,
+      "key": "thresh_n6",
+      "note": "Threshold 2n^3 - 3n^2 at n = 6",
+      "ratio": null,
+      "raw": "324",
+      "tex": "324",
+      "word": "three hundred twenty-four"
+    },
+    "top_n4_r1": {
+      "auxiliary": false,
+      "key": "top_n4_r1",
+      "note": "Rank 1 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "top_n4_r10": {
+      "auxiliary": false,
+      "key": "top_n4_r10",
+      "note": "Rank 10 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "80",
+      "tex": "80",
+      "word": "eighty"
+    },
+    "top_n4_r2": {
+      "auxiliary": false,
+      "key": "top_n4_r2",
+      "note": "Rank 2 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "112",
+      "tex": "112",
+      "word": "one hundred twelve"
+    },
+    "top_n4_r3": {
+      "auxiliary": false,
+      "key": "top_n4_r3",
+      "note": "Rank 3 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "100",
+      "tex": "100",
+      "word": "one hundred"
+    },
+    "top_n4_r4": {
+      "auxiliary": false,
+      "key": "top_n4_r4",
+      "note": "Rank 4 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "96",
+      "tex": "96",
+      "word": "ninety-six"
+    },
+    "top_n4_r5": {
+      "auxiliary": false,
+      "key": "top_n4_r5",
+      "note": "Rank 5 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "91",
+      "tex": "91",
+      "word": "ninety-one"
+    },
+    "top_n4_r6": {
+      "auxiliary": false,
+      "key": "top_n4_r6",
+      "note": "Rank 6 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "88",
+      "tex": "88",
+      "word": "eighty-eight"
+    },
+    "top_n4_r7": {
+      "auxiliary": false,
+      "key": "top_n4_r7",
+      "note": "Rank 7 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "87",
+      "tex": "87",
+      "word": "eighty-seven"
+    },
+    "top_n4_r8": {
+      "auxiliary": false,
+      "key": "top_n4_r8",
+      "note": "Rank 8 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "84",
+      "tex": "84",
+      "word": "eighty-four"
+    },
+    "top_n4_r9": {
+      "auxiliary": false,
+      "key": "top_n4_r9",
+      "note": "Rank 9 top-10 polynomial value at n = 4",
+      "ratio": null,
+      "raw": "81",
+      "tex": "81",
+      "word": "eighty-one"
+    },
+    "top_n5_r1": {
+      "auxiliary": false,
+      "key": "top_n5_r1",
+      "note": "Rank 1 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "250",
+      "tex": "250",
+      "word": "two hundred fifty"
+    },
+    "top_n5_r10": {
+      "auxiliary": false,
+      "key": "top_n5_r10",
+      "note": "Rank 10 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "175",
+      "tex": "175",
+      "word": "one hundred seventy-five"
+    },
+    "top_n5_r2": {
+      "auxiliary": false,
+      "key": "top_n5_r2",
+      "note": "Rank 2 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "225",
+      "tex": "225",
+      "word": "two hundred twenty-five"
+    },
+    "top_n5_r3": {
+      "auxiliary": false,
+      "key": "top_n5_r3",
+      "note": "Rank 3 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "205",
+      "tex": "205",
+      "word": "two hundred five"
+    },
+    "top_n5_r4": {
+      "auxiliary": false,
+      "key": "top_n5_r4",
+      "note": "Rank 4 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "200",
+      "tex": "200",
+      "word": "two hundred"
+    },
+    "top_n5_r5": {
+      "auxiliary": false,
+      "key": "top_n5_r5",
+      "note": "Rank 5 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "189",
+      "tex": "189",
+      "word": "one hundred eighty-nine"
+    },
+    "top_n5_r6": {
+      "auxiliary": false,
+      "key": "top_n5_r6",
+      "note": "Rank 6 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "185",
+      "tex": "185",
+      "word": "one hundred eighty-five"
+    },
+    "top_n5_r7": {
+      "auxiliary": false,
+      "key": "top_n5_r7",
+      "note": "Rank 7 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "184",
+      "tex": "184",
+      "word": "one hundred eighty-four"
+    },
+    "top_n5_r8": {
+      "auxiliary": false,
+      "key": "top_n5_r8",
+      "note": "Rank 8 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "180",
+      "tex": "180",
+      "word": "one hundred eighty"
+    },
+    "top_n5_r9": {
+      "auxiliary": false,
+      "key": "top_n5_r9",
+      "note": "Rank 9 top-10 polynomial value at n = 5",
+      "ratio": null,
+      "raw": "176",
+      "tex": "176",
+      "word": "one hundred seventy-six"
+    },
+    "top_n6_r1": {
+      "auxiliary": false,
+      "key": "top_n6_r1",
+      "note": "Rank 1 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "432",
+      "tex": "432",
+      "word": "four hundred thirty-two"
+    },
+    "top_n6_r10": {
+      "auxiliary": false,
+      "key": "top_n6_r10",
+      "note": "Rank 10 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "324",
+      "tex": "324",
+      "word": "three hundred twenty-four"
+    },
+    "top_n6_r2": {
+      "auxiliary": false,
+      "key": "top_n6_r2",
+      "note": "Rank 2 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "396",
+      "tex": "396",
+      "word": "three hundred ninety-six"
+    },
+    "top_n6_r3": {
+      "auxiliary": false,
+      "key": "top_n6_r3",
+      "note": "Rank 3 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "366",
+      "tex": "366",
+      "word": "three hundred sixty-six"
+    },
+    "top_n6_r4": {
+      "auxiliary": false,
+      "key": "top_n6_r4",
+      "note": "Rank 4 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "360",
+      "tex": "360",
+      "word": "three hundred sixty"
+    },
+    "top_n6_r5": {
+      "auxiliary": false,
+      "key": "top_n6_r5",
+      "note": "Rank 5 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "341",
+      "tex": "341",
+      "word": "three hundred forty-one"
+    },
+    "top_n6_r6": {
+      "auxiliary": false,
+      "key": "top_n6_r6",
+      "note": "Rank 6 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "336",
+      "tex": "336",
+      "word": "three hundred thirty-six"
+    },
+    "top_n6_r7": {
+      "auxiliary": false,
+      "key": "top_n6_r7",
+      "note": "Rank 7 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "335",
+      "tex": "335",
+      "word": "three hundred thirty-five"
+    },
+    "top_n6_r8": {
+      "auxiliary": false,
+      "key": "top_n6_r8",
+      "note": "Rank 8 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "330",
+      "tex": "330",
+      "word": "three hundred thirty"
+    },
+    "top_n6_r9": {
+      "auxiliary": false,
+      "key": "top_n6_r9",
+      "note": "Rank 9 top-10 polynomial value at n = 6",
+      "ratio": null,
+      "raw": "325",
+      "tex": "325",
+      "word": "three hundred twenty-five"
+    },
+    "triples_in_top_ten": {
+      "auxiliary": false,
+      "key": "triples_in_top_ten",
+      "note": "Sorted triples yielding one of the top-10 polynomials",
+      "ratio": null,
+      "raw": "163",
+      "tex": "163",
+      "word": "one hundred sixty-three"
+    },
+    "triples_rejected": {
+      "auxiliary": false,
+      "key": "triples_rejected",
+      "note": "Sorted triples with S1 >= 4 strictly below 2n^3 - 3n^2",
+      "ratio": null,
+      "raw": "273",
+      "tex": "273",
+      "word": "two hundred seventy-three"
+    },
+    "unit111_cycle3_orbit": {
+      "auxiliary": false,
+      "key": "unit111_cycle3_orbit",
+      "note": "3-cycle orbit (Q=3, C=-1)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "unit111_distinct_vertices": {
+      "auxiliary": false,
+      "key": "unit111_distinct_vertices",
+      "note": "(1,1,1) triples on 3 distinct vertices",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "unit111_id_orbit": {
+      "auxiliary": false,
+      "key": "unit111_id_orbit",
+      "note": "Identity-matching orbit (Q=0, C=+1)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "unit111_total": {
+      "auxiliary": false,
+      "key": "unit111_total",
+      "note": "Total (1,1,1) single-unit displacement triples",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "unit111_transp_orbit": {
+      "auxiliary": false,
+      "key": "unit111_transp_orbit",
+      "note": "Transposition orbit (Q=2, C=-1)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "unit111_two_vert": {
+      "auxiliary": false,
+      "key": "unit111_two_vert",
+      "note": "(1,1,1) triples supported on 2 distinct vertices",
+      "ratio": null,
+      "raw": "36",
+      "tex": "36",
+      "word": "thirty-six"
+    },
+    "witness_check_max_n": {
+      "auxiliary": false,
+      "key": "witness_check_max_n",
+      "note": "input_param: Upper n in explicit witness verification loop",
+      "ratio": null,
+      "raw": "25",
+      "tex": "25",
+      "word": "twenty-five"
+    }
+  }
+}
