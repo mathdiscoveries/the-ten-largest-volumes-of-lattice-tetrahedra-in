@@ -4,10 +4,7 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact computation script for lattice tetrahedron volumes in {0,...,n}^3. | Sections 1, 2, 3, 4, 8 | 8 s |
-| `paper/figures/make_architecture.py` | Generate Section 1 Discovery and Proof Architecture schematic. | not named in the text | 2 s |
-| `paper/figures/make_hero.py` | Generate wide Page-1 hero graphic: top-10 volume spectrum and sharpness crossover. | not named in the text | 1 s |
-| `paper/figures/make_spectrum_gaps.py` | Generate body figure: full spectrum gap structure (n=2..5) and 21-polynomial taxonomy. | not named in the text | 4 s |
+| `paper/compute.py` | Hermetic exact computation script for lattice tetrahedron volumes in {0,...,n}^3. | Sections 1, 2, 3, 4, 8 | 7 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
 
 ## What rests on a program
@@ -16,10 +13,10 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-27-v4 of the paper.
+These files belong to the edition 2026-12-28-v5 of the paper.
 
 ## Checksums
 
