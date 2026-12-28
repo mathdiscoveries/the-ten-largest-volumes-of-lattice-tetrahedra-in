@@ -110,6 +110,67 @@ sources:
     relationship: background
     author_endorsement: participated
     note: "Companion research preprint (version 3, December 20, 2026; archived PDF SHA-256 30a0a0ce0b7dabf95d7316002acdf4f6c540a183b883554f0da99b868ec943c6; verified from supplied archived version 3 text without live network fetch). Both findings were recorded on 2026-11-25, and the displacement companion was archived prior to this revision; proves the displacement-indexed maximum M_n(s) for 0 <= s <= 6n - 3 in Lean 4 package LatticeTetrahedraDisplacement, complementary to this formalization's self-contained upper-window classification."
+  - title: "Maximal determinants and saturated D-optimal designs of orders 19 and 37"
+    authors:
+      - "Richard P. Brent"
+      - "William Orrick"
+      - "Judy-anne Osborn"
+      - "Paul Zimmermann"
+    id: "arXiv:1112.4160"
+    type: paper
+    location: "https://arxiv.org/abs/1112.4160"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the enumeration of integer tetrahedra"
+    authors:
+      - "James East"
+      - "Michael Hendriksen"
+      - "Laurence Park"
+    id: "arXiv:2112.00899"
+    type: paper
+    location: "https://arxiv.org/abs/2112.00899"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Classification of width 1 lattice tetrahedra by their multi-width"
+    authors:
+      - "Girtrude Hamm"
+    id: "arXiv:2304.03627"
+    type: paper
+    location: "https://arxiv.org/abs/2304.03627"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Largest j-simplices in d-cubes: Some relatives of the hadamard maximum determinant problem"
+    authors:
+      - "Matthew Hudelson"
+      - "Victor Klee"
+      - "David Larman"
+    id: "doi:10.1016/0024-3795(95)00541-2"
+    type: paper
+    location: "https://doi.org/10.1016/0024-3795(95)00541-2"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "A uniform formula on the number of integer matrices with given determinant and height"
+    authors:
+      - "Muhammad Afifurrahman"
+    id: "doi:10.1016/j.jnt.2025.10.011"
+    type: paper
+    location: "https://doi.org/10.1016/j.jnt.2025.10.011"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "D-Optimal Saturated Factorial Designs with Three Factors"
+    authors:
+      - "Stavros A. Chatzopoulos"
+    id: "doi:10.3390/math14213987"
+    type: paper
+    location: "https://doi.org/10.3390/math14213987"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations:
   - id: "https://doi.org/10.5281/zenodo.25465048"

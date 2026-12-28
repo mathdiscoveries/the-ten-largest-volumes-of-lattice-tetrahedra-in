@@ -69,3 +69,12 @@ Background literature documenting empirical lattice-tetrahedron volume spectra, 
 - G. Balletti (2020), *Enumeration of lattice polytopes by their volume*, Discrete & Computational Geometry (`doi:10.1007/s00454-020-00187-y`, `arXiv:1811.03357`).
 
 Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `reader_sha256` is the digest of the shipped file in this repository, `source_sha256` is the pre-export source digest before reader-copy edits, and `dossier_sha256` records the pre-edit dossier digest for Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts and fidelity manifests (`receipt.json`, `fidelity.json`) are reissued on recertification and do not carry `dossier_sha256` entries in `READER_CHECKSUMS.json` (and appear there only when reader-copy sanitization modifies them), so their digests can differ from the printed ones.
+
+## Prior Work and Antecedents
+
+- Richard P. Brent, William Orrick, Judy-anne Osborn, Paul Zimmermann, "Maximal determinants and saturated D-optimal designs of orders 19 and 37" ([arXiv:1112.4160](https://arxiv.org/abs/1112.4160)).
+- James East, Michael Hendriksen, Laurence Park, "On the enumeration of integer tetrahedra" ([arXiv:2112.00899](https://arxiv.org/abs/2112.00899)).
+- Girtrude Hamm, "Classification of width 1 lattice tetrahedra by their multi-width" ([arXiv:2304.03627](https://arxiv.org/abs/2304.03627)).
+- Matthew Hudelson, Victor Klee, David Larman, "Largest j-simplices in d-cubes: Some relatives of the hadamard maximum determinant problem" ([doi:10.1016/0024-3795(95)00541-2](https://doi.org/10.1016/0024-3795(95)00541-2)).
+- Muhammad Afifurrahman, "A uniform formula on the number of integer matrices with given determinant and height" ([doi:10.1016/j.jnt.2025.10.011](https://doi.org/10.1016/j.jnt.2025.10.011)).
+- Stavros A. Chatzopoulos, "D-Optimal Saturated Factorial Designs with Three Factors" ([doi:10.3390/math14213987](https://doi.org/10.3390/math14213987)).
