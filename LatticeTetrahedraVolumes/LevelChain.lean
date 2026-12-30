@@ -26,8 +26,9 @@ Decomposes every lattice tetrahedron `P : Fin 4 → {0, ..., n}³` into decreasi
 1. Over `{0, 1}⁴`, `|binDet X Y Z| ≤ 2`, with equality forcing `|X| = |Y| = |Z| = 2` and a
    regular-tetrahedron triple (uniquely canonicalized under cube reflections and `S₄` to
    `canonX = {1, 2}`, `canonY = {2, 3}`, `canonZ = {1, 3}`).
-2. Each decreasing chain contains at most one 2-element mask, giving the universal bound
-   `sixVol P ≤ n³ + p · q · r`, where `p = n - a`, `q = n - b`, `r = n - c`.
+2. All 2-element masks in one decreasing chain are equal, though many levels can have that mask.
+   Let `p`, `q`, `r` be the numbers of x-, y- and z-levels whose mask has two elements, and let
+   `a = n - p`, `b = n - q`, `c = n - r` be the deficiencies. Then `sixVol P ≤ n³ + p · q · r`.
 3. For every `n ≥ 4`, the cutoff `2n³ - 3n²` exceeds `n³`. Whenever `sixVol P ≥ 2n³ - 3n²`,
    the `n³`-term level sum cannot have `|binDet| ≤ 1` everywhere, forcing at least one
    regular level triple `(t₀, s₀, r₀)` with `|binDet| = 2`
@@ -38,7 +39,8 @@ Decomposes every lattice tetrahedron `P : Fin 4 → {0, ..., n}³` into decreasi
    vertex relabeling send the forced `|binDet| = 2` triple to the canonical masks
    `(canonX, canonY, canonZ)` (fixing the unique 2-element mask on each axis while
    preserving `sixVol` and the deficiencies `a, b, c`); canonical axis swaps then sort
-   `a ≥ b ≥ c`, reducing to 436 explicit displacement triples in `{0, 1, 2, 3}`, verified by
+   `a ≥ b ≥ c`, reducing to 436 explicit triples of displacement quadruples with entries
+   in `{0, 1, 2, 3}`, verified by
    pure-kernel `decide` to yield either one of the ten polynomials in `topTenValues n` or a
    value strictly below `2n³ - 3n²` for every `n ≥ 4`.
 
@@ -121,7 +123,8 @@ private lemma binDet_eq_bdet9 {X Y Z : Mask}
   simp only [binDet, bdet9, signedSixVol, hx0, hy0, hz0, ind, Bool.false_eq_true, ↓reduceIte]
   ring
 
-/-- Decidable check over all `512` anchored triples `(X, Y, Z)` with `X 0 = Y 0 = Z 0 = false`. -/
+/-- Checks one anchored triple. The lemma `checkBdet9_all` verifies all `512` choices of the nine
+bits. -/
 private def checkBdet9 (x1 x2 x3 y1 y2 y3 z1 z2 z3 : Bool) : Bool :=
   let d := bdet9 x1 x2 x3 y1 y2 y3 z1 z2 z3
   let cx := (if x1 then 1 else 0) + (if x2 then 1 else 0) + (if x3 then 1 else 0)
@@ -536,7 +539,7 @@ lemma prod_le_of_sum_ge_four {n a b c : ℕ}
         · rw [ha1, hb2, hc1]; push_cast; nlinarith
         · rw [ha1, hb1, hc2]; push_cast; nlinarith
 
-/-- Reflection and vertex-permutation behavior of `twoCount`. -/
+/-- Reflecting the x-coordinate reverses the order of the x-levels and complements their masks. -/
 lemma xLevel_reflectX {n : ℕ} (P : Fin 4 → LatticePoint) (_hP : ∀ i, InCube n (P i))
     (t : Fin n) :
     xLevel n (fun i => reflectX n (P i)) t =
@@ -732,8 +735,8 @@ def checkTriple (t : (ℕ × ℕ × ℕ × ℕ) × (ℕ × ℕ × ℕ × ℕ) ×
      decide (0 ≤ 8 * (S1 - 3) - Q) &&
      decide (0 < 16 * (S1 - 3) - 4 * Q - C)))
 
-/-- Nested bounded-depth certificate checking all `436` displacement triples with
-`a ≥ b ≥ c` and `a + b + c ≤ 3`. -/
+/-- Nested certificate for a fixed `(a, b, c)`. The seven checks below together cover all `436`
+sorted displacement triples of total deficiency at most three. -/
 def checkAxisTriple (a b c : ℕ) : Bool :=
   (xTuples a).all fun dx =>
     (yTuples b).all fun dy =>

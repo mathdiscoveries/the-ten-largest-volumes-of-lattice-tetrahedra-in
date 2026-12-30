@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5)"
-  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For every integer n >= 5, the integers v >= 2n^3 - 3n^2 arising as 6*volume = |det(P1-P0, P2-P0, P3-P0)| of a lattice tetrahedron with vertices in {0,...,n}^3 are exactly the ten strictly decreasing polynomials 2n^3, n^2(2n-1), n(n^2+(n-1)^2), 2n^2(n-1), n^3+(n-1)^3, n(2n^2-3n+2), (n-1)(2n^2-n+1), n(n-1)(2n-1), (n-1)^2(2n+1), and n^2(2n-3). For n >= 4, the cutoff 2n^3 - 3n^2 exceeds n^3, so the multilinear level-chain decomposition over binary 4-vertex masks forces a binary determinant of absolute value 2; reflections and vertex relabeling canonicalize the masks, universal chain-deficiency bounds handle S >= 4, and axis sorting reduces S <= 3 to a 436-case kernel-decided cubic classification, also proving sharpness at n = 4 (11 achievable values >= 80, including 82). No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
+  description: "Pure-kernel Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems unconditionally (zero sorry in the proved solution and library, zero native_decide, standard axioms only). For every integer n >= 5, the integers v >= 2n^3 - 3n^2 arising as 6*volume = |det(P1-P0, P2-P0, P3-P0)| of a lattice tetrahedron with vertices in {0,...,n}^3 are exactly the values of the following ten polynomials, listed in strictly decreasing order: 2n^3, n^2(2n-1), n(n^2+(n-1)^2), 2n^2(n-1), n^3+(n-1)^3, n(2n^2-3n+2), (n-1)(2n^2-n+1), n(n-1)(2n-1), (n-1)^2(2n+1), and n^2(2n-3). For n >= 4 and v >= 2n^3 - 3n^2, we have v > n^3, so the level-chain expansion contains a binary determinant of absolute value 2. When n >= 5, a universal bound shows that every tetrahedron in this range is, up to cube symmetries and vertex relabeling, one of 436 displacement patterns. When n = 4, any other tetrahedron in this range has v = 80, 81 or 82. At n = 4 there are exactly 11 achievable values >= 80, including 82. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/the-ten-largest-volumes-of-lattice-tetrahedra-in"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -41,7 +41,7 @@ sources:
     location: "https://oeis.org/A103661"
     relationship: background
     author_endorsement: n/a
-    note: "Open-access OEIS entry (2005) read directly; tabulates the smallest missing normalized volume for n = 2..14."
+    note: "Open-access OEIS entry (2005) read directly; tabulates the smallest missing integer value of 6V for four distinct grid vertices for n = 2..14."
   - title: "A Survey of the Hadamard Maximal Determinant Problem"
     authors:
       - "Patrick Browne"
@@ -51,9 +51,9 @@ sources:
     id: "arxiv:2104.06756"
     type: paper
     location: "https://arxiv.org/abs/2104.06756"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: n/a
-    note: "Electronic Journal of Combinatorics 28 (2021), no. 4, #P4.41, doi:10.37236/10367; open-access arXiv:2104.06756v4 PDF read directly."
+    note: "Theorem 1 is Hadamard's determinant bound, which implies the classical maximum 2n^3 in the lattice cube. C4 gives this maximum for n >= 5 and C5 gives it for n = 4. The proof does not use Theorem 1. The lemma abs_binDet_le_two proves by another argument, a check of 512 anchored cases, the bound 2 that Theorem 1 implies for |signedSixVol| of four points in {0,1}^3. Electronic Journal of Combinatorics 28 (2021), no. 4, #P4.41, doi:10.37236/10367; open-access arXiv:2104.06756v4 PDF read directly."
   - title: "Determinants of binary matrices achieve every integral value up to Omega(2^n/n)"
     authors:
       - "Rikhav Shah"
@@ -178,7 +178,7 @@ related_formalizations:
     note: "Complementary companion Lean 4 formalization LatticeTetrahedraDisplacement (preprint version 3 archived December 20, 2026 at DOI 10.5281/zenodo.25465048; both findings recorded 2026-11-25) proving the exact taxicab-displacement volume envelope M_n(s) for 0 <= s <= 6n - 3."
 
 status:
-  scope: "Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems in comparator.json unconditionally (zero external Lean barriers; LatticeTetrahedraVolumes/Verify.lean checks axioms on 61 explicitly listed theorems and lemmas in LatticeTetrahedraVolumes, including all 6 compared theorems; LatticeTetrahedraVolumes/Sanity.lean provides 6 hypothesis-satisfiability witnesses covering all 6 compared theorems plus standalone positive and negative tests covering all specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders)."
+  scope: "Lean 4.35 + Mathlib formalization proving all 6 of 6 compared theorems in comparator.json unconditionally (zero external Lean barriers; LatticeTetrahedraVolumes/Verify.lean checks axioms on 61 explicitly listed theorems and lemmas in LatticeTetrahedraVolumes, including all 6 compared theorems; LatticeTetrahedraVolumes/Sanity.lean provides six nonvacuity examples (four binder-inhabitation checks for C1–C4, a positive-volume example for C0 and an example attaining 82 at n = 4 for C5) plus standalone positive and negative tests covering all specification definitions; Solution.lean and the proved library use zero sorry, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, while Challenge.lean holds the 6 intentional Palomar Comparator sorry placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -204,7 +204,7 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI systems (automated statement-fidelity assessment)"
-  notes: "An automated statement-fidelity assessment examines all 6 compared formal theorem statements, all project-local specification definitions in Challenge.lean, and the Sanity.lean tests (6 hypothesis-satisfiability witnesses plus standalone affirmative and negative definition tests), mapping and comparing the formal statements against the companion informal mathematical statements in LatticeTetrahedraVolumes/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and LatticeTetrahedraVolumes/Verify.lean covering 61 explicitly listed theorems and lemmas, including all 6 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "An automated statement-fidelity assessment examines all 6 compared formal theorem statements, all project-local specification definitions in Challenge.lean, and the Sanity.lean tests (six nonvacuity examples and 19 standalone affirmative and negative definition tests), mapping and comparing the formal statements against the companion informal mathematical statements in LatticeTetrahedraVolumes/fidelity.json. Mechanically, the Lean 4.35.0 kernel (lake build and LatticeTetrahedraVolumes/Verify.lean covering 61 explicitly listed theorems and lemmas, including all 6 compared theorems) verifies zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only. Mechanical Palomar Comparator verification and automated editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "LatticeTetrahedraVolumes"
@@ -212,13 +212,13 @@ alignment:
     - name: "signedSixVol_identities_and_nondegenerate"
       informal: "Claim C0: signedSixVol equals both the 3x3 edge-vector Matrix.det and the 4x4 homogeneous Matrix.det, sixVol is S4-invariant under vertex permutations, and positive sixVol forces pairwise distinct vertices."
     - name: "topTenList_strictly_decreasing_and_card"
-      informal: "Claim C1: for every n >= 4, the ten polynomials in topTenList n are strictly decreasing, have cardinality 10, and satisfy v >= 2n^3 - 3n^2."
+      informal: "Claim C1: for every n >= 4, the list topTenList n is strictly decreasing, the set topTenValues n has cardinality 10, and every v in that set satisfies v >= 2n^3 - 3n^2."
     - name: "topTenValues_achievable"
       informal: "Claim C2: for every n >= 2, every value v in the finite set topTenValues n taken by the ten formulas is achievable as sixVol of a lattice tetrahedron in {0,...,n}^3 (formula values can coincide, e.g., at n = 2 both the fourth and sixth formulas equal 8 so topTenValues 2 has 9 elements; the explicit parametric constructions are supplied as proof witnesses in Witnesses.lean)."
     - name: "achievable_ge_threshold_mem_topTen"
       informal: "Claim C3: for every n >= 5, every achievable normalized volume v >= 2n^3 - 3n^2 belongs to topTenValues n."
     - name: "ten_largest_volumes_classification"
-      informal: "Claim C4: for every n >= 5, the set of achievable normalized volumes v >= 2n^3 - 3n^2 equals topTenValues n, has cardinality 10, and is strictly decreasing in the stated order."
+      informal: "Claim C4: for every n >= 5, the set of achievable normalized volumes v >= 2n^3 - 3n^2 equals topTenValues n and has cardinality 10. The list topTenList n is strictly decreasing for every n >= 5."
     - name: "sharpness_at_four"
       informal: "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and achieved existentially by a lattice tetrahedron in {0,...,4}^3 (an explicit four-vertex witness is verified in Witnesses.lean via isAchievableSixVol_four_82)."
 

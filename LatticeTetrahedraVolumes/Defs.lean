@@ -46,7 +46,8 @@ def signedSixVol (p₀ p₁ p₂ p₃ : LatticePoint) : ℤ :=
 def sixVol (p₀ p₁ p₂ p₃ : LatticePoint) : ℤ :=
   |signedSixVol p₀ p₁ p₂ p₃|
 
-/-- Achievability of `v` as `6 · vol` of a lattice tetrahedron with vertices in `{0, ..., n}³`. -/
+/-- Achievability of `v` as `sixVol` of four points in `{0, ..., n}³`. The points may coincide or
+be coplanar, and then `v = 0`. -/
 def IsAchievableSixVol (n : ℕ) (v : ℤ) : Prop :=
   ∃ p₀ p₁ p₂ p₃ : LatticePoint,
     InCube n p₀ ∧ InCube n p₁ ∧ InCube n p₂ ∧ InCube n p₃ ∧

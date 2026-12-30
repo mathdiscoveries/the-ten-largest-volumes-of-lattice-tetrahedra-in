@@ -1,197 +1,110 @@
 {
   "schema_version": 2,
-  "target": "LatticeTetrahedraVolumes",
-  "spec_module": "Challenge",
-  "spec_sha256": "f8dba17d3361ea856c5773c5ede9a7e4aa87abb8ff3c9e0c2e4027af34620074",
-  "sources_sha256": "15ce1f10911c460b69b5fd584bf9ca00fc9ae4e9ee994d83ca45a2ff2b192d32",
+  "discipline": "pure-math",
+  "sources_sha256": "d5ea34afcd647f39f04a1846c02d75a2bdb81c06c545c9a9ff5a748ae45acfb3",
   "verdict": "PASS",
   "blocking_reds": 0,
-  "discipline": "pure-math",
-  "open_problems": [],
-  "external_hypotheses": [],
   "scope": {
     "axiom_reports": 61,
-    "specification_definitions": 10,
     "compared_theorems": 6,
-    "supporting": 0,
-    "note": "axiom_reports counts 61 explicitly listed library theorems and lemmas in LatticeTetrahedraVolumes/Verify.lean, including all 6 compared theorems. Here scope.supporting tracks non-compared supporting ledger entries outside comparator.json (recorded as 0) rather than the is_main split inside claims (the 6 compared claims comprise 5 main and 1 supporting)."
+    "supporting": 55,
+    "note": "LatticeTetrahedraVolumes/Verify.lean runs #print axioms on 61 declarations: the 6 library theorems that prove the statements compared in Challenge.lean and 55 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
   },
   "claims": [
     {
+      "id": "C0",
       "claim_id": "C0",
-      "informal_statement": "Claim C0: signedSixVol equals both the 3x3 edge-vector Matrix.det and the 4x4 homogeneous Matrix.det, sixVol is S4-invariant under vertex permutations, and positive sixVol forces pairwise distinct vertices.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": false,
+      "informal_statement": "Claim C0: signedSixVol equals both the 3x3 edge-vector Matrix.det and the 4x4 homogeneous Matrix.det, sixVol is S4-invariant under vertex permutations, and positive sixVol forces pairwise distinct vertices.",
       "lean_theorem": "LatticeTetrahedraVolumes.signedSixVol_identities_and_nondegenerate",
       "lean_statement_sha256": "88268942a278573033deeeb840457832d5060a0f711f8ec5cccded5085d62ce7",
-      "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
-    },
-    {
-      "claim_id": "C1",
-      "informal_statement": "Claim C1: for every n >= 4, the ten polynomials in topTenList n are strictly decreasing, have cardinality 10, and satisfy v >= 2n^3 - 3n^2.",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Basic.lean proves both determinant equalities for unrestricted integer triples with the specified row order. A function on Fin 4 represents an arbitrary ordered quadruple. Permuting the homogeneous rows preserves the absolute determinant, and equal rows at distinct indices force zero. Injectivity under strict positivity is precisely the distinctness asserted in item 4. The explanatory paragraph rules out a converse."
+    },
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": false,
+      "informal_statement": "Claim C1: for every n >= 4, the list topTenList n is strictly decreasing, the set topTenValues n has cardinality 10, and every v in that set satisfies v >= 2n^3 - 3n^2.",
       "lean_theorem": "LatticeTetrahedraVolumes.topTenList_strictly_decreasing_and_card",
       "lean_statement_sha256": "09e8aaf775ba31ef5e3da57ec87a69bae421fd711e3e20a80304885169157911",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "For n ≥ 4, List.Pairwise (· > ·) compares every earlier entry with every later entry of the displayed list. Witnesses.lean derives absence of duplicates, hence cardinality ten after conversion to a finset, and proves the inclusive threshold bound for every member. The final entry is n²(2n − 3) = T(n).",
       "nonvacuous_witness": "LatticeTetrahedraVolumes.Sanity.topTenList_strictly_decreasing_and_card_nonvacuous"
     },
     {
+      "id": "C2",
       "claim_id": "C2",
+      "is_main": false,
       "informal_statement": "Claim C2: for every n >= 2, every value v in the finite set topTenValues n taken by the ten formulas is achievable as sixVol of a lattice tetrahedron in {0,...,n}^3 (formula values can coincide, e.g., at n = 2 both the fourth and sixth formulas equal 8 so topTenValues 2 has 9 elements; the explicit parametric constructions are supplied as proof witnesses in Witnesses.lean).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
       "lean_theorem": "LatticeTetrahedraVolumes.topTenValues_achievable",
       "lean_statement_sha256": "d69aecf25d6d3544862ce1d31144aa6625497c46bbc7073c9b0fd1d3c078f44b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "For every n ≥ 2 and each member of the finset, Witnesses.lean supplies four integer triples, proves the inclusive cube bounds and evaluates their absolute determinant. The construction can depend on the entry. At n = 2 the repeated value 8 requires no assumption of distinct list entries.",
       "nonvacuous_witness": "LatticeTetrahedraVolumes.Sanity.topTenValues_achievable_nonvacuous"
     },
     {
+      "id": "C3",
       "claim_id": "C3",
+      "is_main": false,
       "informal_statement": "Claim C3: for every n >= 5, every achievable normalized volume v >= 2n^3 - 3n^2 belongs to topTenValues n.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
-      "is_main": true,
       "lean_theorem": "LatticeTetrahedraVolumes.achievable_ge_threshold_mem_topTen",
       "lean_statement_sha256": "452814b7cf4be1e73285e2917e5fcc9be7d7ec5cc625b7ada6cd6e4e02a0120b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "For arbitrary integer v, Lean assumes exactly n ≥ 5, a realization by four cube points and T(n) ≤ v. LevelChain.lean derives a regular level from this cutoff. It exhausts the small deficiencies and rules out larger ones by a strict upper bound. Neither a special position of the vertices nor strict inequality at T(n) is required.",
       "nonvacuous_witness": "LatticeTetrahedraVolumes.Sanity.achievable_ge_threshold_mem_topTen_nonvacuous"
     },
     {
+      "id": "C4",
       "claim_id": "C4",
-      "informal_statement": "Claim C4: for every n >= 5, the set of achievable normalized volumes v >= 2n^3 - 3n^2 equals topTenValues n, has cardinality 10, and is strictly decreasing in the stated order.",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "Claim C4: for every n >= 5, the set of achievable normalized volumes v >= 2n^3 - 3n^2 equals topTenValues n and has cardinality 10. The list topTenList n is strictly decreasing for every n >= 5.",
       "lean_theorem": "LatticeTetrahedraVolumes.ten_largest_volumes_classification",
       "lean_statement_sha256": "ef7a4bdb3d5230dd94718310fab9653859762ecd6ceca842450f319c5705e68a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "required",
+      "justification": "For n ≥ 5 the equivalence quantifies over all integers v. Its left side conjoins achievability and the inclusive bound. C3 supplies the forward implication, C2 and the bound in C1 the reverse. C1 gives the cardinality and pairwise order. The source defines normalized volume by the absolute determinant, which C0 identifies with sixVol. The Euclidean interpretation uses the usual simplex formula.",
       "nonvacuous_witness": "LatticeTetrahedraVolumes.Sanity.ten_largest_volumes_classification_nonvacuous"
     },
     {
+      "id": "C5",
       "claim_id": "C5",
-      "informal_statement": "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and achieved existentially by a lattice tetrahedron in {0,...,4}^3 (an explicit four-vertex witness is verified in Witnesses.lean via isAchievableSixVol_four_82).",
-      "fidelity": "exact",
-      "counts_as_lean": true,
       "is_main": true,
+      "informal_statement": "Claim C5: sharpness at n = 4: the achievable normalized volumes v >= 80 form an exact 11-element set equal to insert 82 (topTenValues 4), with 82 not in topTenValues 4 and achieved existentially by a lattice tetrahedron in {0,...,4}^3 (an explicit four-vertex witness is verified in Witnesses.lean via isAchievableSixVol_four_82).",
       "lean_theorem": "LatticeTetrahedraVolumes.sharpness_at_four",
       "lean_statement_sha256": "98f29ee356629756a5f95aceb9509085e410efc1f1d304a09909943a90e8fd27",
+      "fidelity": "exact",
+      "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "nonvacuous_witness": null
+      "justification": "At n = 4 the threshold evaluates to 80. The equivalence uses finset insertion of 82, exactly union with its singleton. The proof bounds the large-deficiency case by 82, checks that 80 and 81 are already listed, and uses the small-deficiency result for the remaining case. It proves nonmembership of 82, size eleven after insertion, the threshold comparison and an explicit realization of 82."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "LatticeTetrahedraVolumes.edgeMatrix",
       "kind": "nat_truncating_sub",
-      "justification": "Both operands in each of the nine differences are projections of integer triples. Each entry lies in ℤ, so an edge from x = 4 to x = 2 has x component −2. There is no truncating ℕ subtraction."
+      "justification": "LatticePoint has integer coordinates. All edge differences are computed in ℤ and stored in an integer matrix, so a coordinate difference of 0 − 1 gives −1."
     },
     {
       "declaration": "LatticeTetrahedraVolumes.topTenList",
       "kind": "nat_truncating_sub",
-      "justification": "The local m is cast to ℤ before polynomial evaluation. Every difference uses integer operands, including m − 1 inside powers and 2m − 3 in the last factor. At n = 1 the last entry is −1. No difference uses ℕ subtraction."
+      "justification": "The local m is explicitly the integer cast of n. The list has type List ℤ and every polynomial subtraction is signed, including 2m − 1 at m = 0."
     },
     {
       "declaration": "LatticeTetrahedraVolumes.volumeThreshold",
       "kind": "nat_truncating_sub",
-      "justification": "Each base n is cast to ℤ before exponentiation. The exponents are natural numbers, while the two products and their difference are integers. At n = 1 the difference is 2 − 3 = −1, which truncating ℕ subtraction would erase."
+      "justification": "The definition casts n to ℤ before exponentiation in both terms. Subtraction is in ℤ, as illustrated by T(1) = −1."
     }
   ],
-  "domain_model_checks": [
-    {
-      "decl": "LatticeTetrahedraVolumes.InCube",
-      "discipline": "pure-math",
-      "canonical_reference": "Beck and Robins, Computing the Continuous Discretely, 2nd ed., Springer, 2015, Chapter 1.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Each coordinate has both inclusive bounds in ℤ. All boundary and interior lattice points occur, with the origin alone at n = 0."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.IsAchievableSixVol",
-      "discipline": "pure-math",
-      "canonical_reference": "Beck and Robins, Computing the Continuous Discretely, 2nd ed., Springer, 2015, Chapter 1.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Four independent existential choices each satisfy InCube. Their absolute determinant must equal v. Repeated or coplanar vertices can realize zero only. The classified values are positive."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.LatticePoint",
-      "discipline": "pure-math",
-      "canonical_reference": "Beck and Robins, Computing the Continuous Discretely, 2nd ed., Springer, 2015, Chapter 1.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The product ℤ × (ℤ × ℤ) represents every integer triple uniquely. The ambient lattice has fixed dimension three."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.edgeMatrix",
-      "discipline": "pure-math",
-      "canonical_reference": "Ziegler, Lectures on Polytopes, Graduate Texts in Mathematics 152, Springer, 1995.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Rows in order are the three directed edges from the first vertex. Using rows gives the same determinant as the transposed column convention."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.homogMatrix",
-      "discipline": "pure-math",
-      "canonical_reference": "Ziegler, Lectures on Polytopes, Graduate Texts in Mathematics 152, Springer, 1995.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Rows start with 1 and follow vertex order. Subtracting the first row from each later row and expanding down column one recovers the edge determinant with positive cofactor sign."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.signedSixVol",
-      "discipline": "pure-math",
-      "canonical_reference": "Beck and Robins, Computing the Continuous Discretely, 2nd ed., Springer, 2015, Chapter 1.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The three minors have cofactor signs +, −, + in the first row. This is the oriented edge determinant in the standard lattice basis."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.sixVol",
-      "discipline": "pure-math",
-      "canonical_reference": "Beck and Robins, Computing the Continuous Discretely, 2nd ed., Springer, 2015, Chapter 1.",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The absolute determinant is the normalized three-dimensional simplex volume. The standard simplex has Euclidean volume 1/6, so this integer is six times ordinary volume."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.topTenList",
-      "discipline": "pure-math",
-      "canonical_reference": "Section 1 / Defs.lean (ordered top-ten polynomial list)",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The ten problem-specific cubics are evaluated in the given order over ℤ. No ranking is assumed. The classification as the largest ten starts at n = 5."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.topTenValues",
-      "discipline": "pure-math",
-      "canonical_reference": "Section 1 / Defs.lean (top-ten finite set)",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "Finite-set conversion preserves exactly the values of the ten formulas. At n = 2 the fourth and sixth coincide at 8. The size-ten claim begins at n = 4."
-    },
-    {
-      "decl": "LatticeTetrahedraVolumes.volumeThreshold",
-      "discipline": "pure-math",
-      "canonical_reference": "Section 1 / Defs.lean (upper-window threshold)",
-      "restrictions": [],
-      "stated_in": [],
-      "fidelity": "exact",
-      "notes": "The specified cutoff is the tenth polynomial n²(2n − 3). Its inclusive use preserves the last value, including 80 at n = 4."
-    }
-  ],
-  "shipped_source_files": 7
+  "external_hypotheses": [],
+  "open_problems": []
 }

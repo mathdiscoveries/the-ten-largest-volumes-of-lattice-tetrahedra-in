@@ -12,8 +12,9 @@ import Mathlib.Tactic.NormNum
 # Specification Sanity Checks for `LatticeTetrahedraVolumes`
 
 Imports `Challenge` (never `Defs` or `Solution`) and provides:
-1. Six hypothesis-satisfiability witnesses (`*_nonvacuous`), one for each compared
-   theorem `C0`–`C5` in `comparator.json`.
+1. Six nonvacuity examples (`*_nonvacuous`) for the compared theorems in `comparator.json`.
+   These comprise four binder-inhabitation checks (`C1`–`C4`), a positive-volume example (`C0`)
+   and an example attaining `82` (`C5`).
 2. Separate standalone affirmative and negative sanity tests covering every project-local
    definition in `Challenge.lean`.
 -/
@@ -22,7 +23,7 @@ Imports `Challenge` (never `Defs` or `Solution`) and provides:
 
 namespace LatticeTetrahedraVolumes.Sanity
 
-/-! ### Hypothesis-Satisfiability Witnesses (`C0`–`C5`) -/
+/-! ### Nonvacuity Examples (`C0`–`C5`) -/
 
 /-- Witness for `C0` (`signedSixVol_identities_and_nondegenerate`): explicit non-degenerate
 regular tetrahedron in `{0, 1}³` with `sixVol = 2 > 0`. -/

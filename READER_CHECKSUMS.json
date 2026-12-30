@@ -1,7 +1,15 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "7f0c063bc223724994584dee1bf710e77a662ce72b50fe83f400db287e5c0cfb",
+      "source_lines": 51,
+      "reader_sha256": "23e4946abc336c7813a4509b0b3780ae2d67a60a3dbb7f2d930a9380a4782e92",
+      "reader_lines": 111,
+      "summary": "standalone reader metadata export"
+    },
     {
       "path": "CITATION.cff",
       "source_sha256": "2ed7d0ee8bcfd20d8500d080b9fb802c2493f67ddd25b55eb1cc04fff977c97a",
@@ -11,11 +19,252 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "7ab923a23102b9a9374e0812bbf983392f66192550acf44216356e0c30e648e7",
+      "source_lines": 132,
+      "reader_sha256": "7ab923a23102b9a9374e0812bbf983392f66192550acf44216356e0c30e648e7",
+      "reader_lines": 132,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "f8dba17d3361ea856c5773c5ede9a7e4aa87abb8ff3c9e0c2e4027af34620074",
+      "dossier_code_sha256": "b01367d09f1ad93921892594601772025acf7571a49aa5a11baa844a051b7e4b",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LatticeTetrahedraVolumes/Basic.lean",
+      "source_sha256": "5010ad42a1009fcb3eeb44dfcaf1f1d68041320dcbbe6a8a1147fcda7190b4d8",
+      "source_lines": 185,
+      "reader_sha256": "5010ad42a1009fcb3eeb44dfcaf1f1d68041320dcbbe6a8a1147fcda7190b4d8",
+      "reader_lines": 185,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "9ab6487af26403497f2415560c7373420f7c362e0461fd90d7f457bd88a64d63",
+      "dossier_code_sha256": "a8097d83737445a10ee28b37dd31076a56340c9c39f53c2281a71bd934749067",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "mod_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LatticeTetrahedraVolumes/Defs.lean",
+      "source_sha256": "6e6882fe1bf339a091ba2125ac8e1041c2114db175769cdcf81a8861ca0665fb",
+      "source_lines": 78,
+      "reader_sha256": "6e6882fe1bf339a091ba2125ac8e1041c2114db175769cdcf81a8861ca0665fb",
+      "reader_lines": 78,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "e7437fe71b25fda3769290b3a1bee2d7987550d0d9a24bf24ed80c2fd6066bf2",
+      "dossier_code_sha256": "1a5cc0aee6afef3cfe8efea17a36e253b1da155cb0825ab9c0e88252b6cb04d1",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "LatticeTetrahedraVolumes/LevelChain.lean",
-      "source_sha256": "549454500e95879d4f35509cee62f4cade45326aa98287f037ba150a78f869d9",
-      "source_lines": 1428,
-      "reader_sha256": "549454500e95879d4f35509cee62f4cade45326aa98287f037ba150a78f869d9",
-      "reader_lines": 1428,
+      "source_sha256": "081e290ed6ec6129a08960f315baa473fbbb6173d6dd6026cf2f4b268424902d",
+      "source_lines": 1431,
+      "reader_sha256": "081e290ed6ec6129a08960f315baa473fbbb6173d6dd6026cf2f4b268424902d",
+      "reader_lines": 1431,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "07ce61e9fb5580ce610012e7b66f34b797a704f75c8d0962216391c392b12b19",
       "dossier_code_sha256": "04729d4589c908e9d4ee5b2b9b05529c78d50cbe4ee9ed091c61d337a157bf34",
@@ -248,34 +497,133 @@
       ]
     },
     {
+      "path": "LatticeTetrahedraVolumes/Sanity.lean",
+      "source_sha256": "ea01aa5f2e3fa5b8f77d34d6ec46b63feacd09421d6ea5652c574cc8775a3508",
+      "source_lines": 156,
+      "reader_sha256": "ea01aa5f2e3fa5b8f77d34d6ec46b63feacd09421d6ea5652c574cc8775a3508",
+      "reader_lines": 156,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "828e113d7b3b8c48b24a0bbdf8a362f4887fa365100a722c795384c57e862fc4",
+      "dossier_code_sha256": "f826f7799f53aaa191e57db738e2dcc1fe2205450cfe90876f6fccab2495a66c",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "LatticeTetrahedraVolumes/Witnesses.lean",
+      "source_sha256": "7d756a581fbb5841b3d8b9b87fa083ac06e7773d20bc875eea6c9bb661271f0b",
+      "source_lines": 152,
+      "reader_sha256": "7d756a581fbb5841b3d8b9b87fa083ac06e7773d20bc875eea6c9bb661271f0b",
+      "reader_lines": 152,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "3dda9954cc2bee47d251a0cb1b9c7efa4e2d97876ac8cccc01bcd4ac9f70281a",
+      "dossier_code_sha256": "73ce0faee5353b4b6c2dd372bbedf94e410c744e8969af94fb61c347b2937219",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          113,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "LatticeTetrahedraVolumes/fidelity.json",
-      "source_sha256": "95080261245f7250bf1514aa163fdaa8983cca1dcd992c7ddef15864260621af",
-      "source_lines": 234,
-      "reader_sha256": "4c7c9046fb12a0e1b9f9034c946a7d370a7114633b3e64634e9987ac5621e80a",
-      "reader_lines": 197,
-      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+      "source_sha256": "cd7cf3fa09b7228119212d8e2d0128bb5708a9d8846903744b91ddaba798f4dd",
+      "source_lines": 128,
+      "reader_sha256": "cb0e296a0cd221eec8dd80e7b53434330c717795898b8c6ec9d416117dd341fd",
+      "reader_lines": 110,
+      "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "LatticeTetrahedraVolumes/receipt.json",
-      "source_sha256": "563589d5d142902ea0cbab9063977c18e24295b265ff39f1d2e9a5412146a47f",
-      "source_lines": 1313,
-      "reader_sha256": "20643e783a05cc9c1e6f6fe8b47e4200f6ebed9a0c89cf8bc4fde48128c95266",
+      "source_sha256": "2d1a5aee6a5f90355493c48ebd676cf30a0a0d72c2af6f58100a8a0d7b45f04d",
+      "source_lines": 1334,
+      "reader_sha256": "1bfaf59841c566fc290e2b5c47faa20ab0a4fe90c7d27c60041ec462ccb012ea",
       "reader_lines": 1179,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "b12ed8d37799f493628d84501bcf649b74c4b91cdc52ccb48ff1f7ccb8a8027b",
-      "source_lines": 69,
-      "reader_sha256": "aed77a8b0060585e64fa3d185ba1e7e9ae7e6e12968dbd6e2d4baaf7a7749405",
+      "source_sha256": "4ae4b05e5c2f5a793b58faf2e8ffc98efb6e8fefdd213b2a6f2d9e620ed76a03",
+      "source_lines": 78,
+      "reader_sha256": "cccb36947be2cbdd302e1dcff51d923bc6989c47c324c9c85e42330ecbd8e8bf",
       "reader_lines": 80,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "f38bdb526294f1e7773e3a52c4b9191f78ffa942f92ecb37f1eb94b07ae81620",
-      "source_lines": 165,
-      "reader_sha256": "9f1527a9478f539a7ab2f334756a7bf82685f5aed794b34db360c69780f7b329",
+      "source_sha256": "638da5c0c68a0025ee451b4e32f1c2ff49eafe6e7e1974cdb792bf4b07f579e4",
+      "source_lines": 226,
+      "reader_sha256": "ecd814cea11e0ffe2f85f93bce407571e436a54ca100898424d2f397599c13c6",
       "reader_lines": 225,
       "summary": "standalone reader metadata export"
     }

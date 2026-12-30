@@ -69,7 +69,8 @@ theorem topTenList_strictly_decreasing_and_card (n : ℕ) (hn : 4 ≤ n) :
     rcases hv with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> nlinarith
   exact ⟨hpw, hcard, hge⟩
 
-/-- Parametric family of displaced inscribed regular tetrahedra in `{0, ..., n}³`. -/
+/-- Displacements from the alternating corners of the side-`n` cube. The resulting vertices lie in
+`{0, ..., n}³` when all displacement entries are at most `n`. -/
 def canonTet (n : ℕ) (dx dy dz : ℕ × ℕ × ℕ × ℕ) : Fin 4 → LatticePoint
   | 0 => ((dx.1 : ℤ), (dy.1 : ℤ), (dz.1 : ℤ))
   | 1 => ((n : ℤ) - (dx.2.1 : ℤ), (dy.2.1 : ℤ), (n : ℤ) - (dz.2.1 : ℤ))

@@ -46,7 +46,8 @@ def signedSixVol (p₀ p₁ p₂ p₃ : LatticePoint) : ℤ :=
 def sixVol (p₀ p₁ p₂ p₃ : LatticePoint) : ℤ :=
   |signedSixVol p₀ p₁ p₂ p₃|
 
-/-- Achievability of `v` as `6 · vol` of a lattice tetrahedron with vertices in `{0, ..., n}³`. -/
+/-- Achievability of `v` as `sixVol` of four points in `{0, ..., n}³`. The points may coincide or
+be coplanar, and then `v = 0`. -/
 def IsAchievableSixVol (n : ℕ) (v : ℤ) : Prop :=
   ∃ p₀ p₁ p₂ p₃ : LatticePoint,
     InCube n p₀ ∧ InCube n p₁ ∧ InCube n p₂ ∧ InCube n p₃ ∧
@@ -74,8 +75,8 @@ def topTenList (n : ℕ) : List ℤ :=
 def topTenValues (n : ℕ) : Finset ℤ :=
   (topTenList n).toFinset
 
-/-- Claim C0: Determinant identities, `S₄` vertex-permutation invariance, and non-degeneracy
-for positive normalized volume. -/
+/-- Claim C0: The two determinant identities for `signedSixVol`, invariance of `sixVol` under every
+permutation of the four vertices, and pairwise distinct vertices whenever `sixVol` is positive. -/
 theorem signedSixVol_identities_and_nondegenerate :
     (∀ p₀ p₁ p₂ p₃ : LatticePoint,
       signedSixVol p₀ p₁ p₂ p₃ = Matrix.det (edgeMatrix p₀ p₁ p₂ p₃)) ∧

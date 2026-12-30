@@ -10,7 +10,7 @@ import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.Ring
 
 /-!
-# Determinant Identities, Symmetries, and Non-Degeneracy
+# Determinant Identities, Symmetries, and Distinct Vertices at Positive Volume
 
 Proves Claim `C0` (`signedSixVol_identities_and_nondegenerate`) together with cube-preserving
 coordinate reflections and axis swaps used in the volume classification.
@@ -74,8 +74,8 @@ theorem sixVol_pos_injective (P : Fin 4 → LatticePoint)
   rw [sixVol, signedSixVol_eq_det_homogMatrix, hdet, abs_zero] at hpos
   exact lt_irrefl 0 hpos
 
-/-- Claim C0: Determinant identities, `S₄` vertex-permutation invariance, and non-degeneracy
-for positive normalized volume. -/
+/-- Claim C0: The two determinant identities for `signedSixVol`, invariance of `sixVol` under every
+permutation of the four vertices, and pairwise distinct vertices whenever `sixVol` is positive. -/
 theorem signedSixVol_identities_and_nondegenerate :
     (∀ p₀ p₁ p₂ p₃ : LatticePoint,
       signedSixVol p₀ p₁ p₂ p₃ = Matrix.det (edgeMatrix p₀ p₁ p₂ p₃)) ∧
