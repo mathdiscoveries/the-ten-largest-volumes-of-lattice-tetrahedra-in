@@ -1,4 +1,4 @@
-# Ten Largest Lattice Tetrahedron Volumes in 3D Cubes (n at Least 5) (Lean 4 Formalization)
+# Ten Largest Lattice Tetrahedron Volumes (Lean 4 Formalization)
 
 Standalone pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization proving all **6 of 6** compared theorems in `comparator.json` unconditionally (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, zero external Lean barriers, standard axioms `{propext, Classical.choice, Quot.sound}` only; `Challenge.lean` intentionally contains the 6 Palomar Comparator `sorry` placeholders).
 
